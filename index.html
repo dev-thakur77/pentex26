@@ -10,6 +10,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
     />
+    <link rel="icon" type="image/png" href="pentax-logo.png" />
     <link rel="stylesheet" href="hark.css" />
     <link rel="stylesheet" href="hark-hero.css" />
     <style>
@@ -30,7 +31,7 @@
 
       /* wordmark */
       .x-mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--x-text); }
-      .x-mark svg { flex: none; color: var(--x-zinc); }
+      .x-mark img { flex: none; height: 34px; width: auto; }
       .x-mark__t { display: grid; line-height: 1; }
       .x-mark__t b { font-weight: var(--weight-bold); font-size: 22px; letter-spacing: 0.2em; }
       .x-mark__t span { font-size: var(--size-caption); letter-spacing: 0.17em; color: var(--x-mute); margin-top: 5px; }
@@ -326,6 +327,50 @@
       .x-notes li::before { content: ""; position: absolute; left: -18px; top: 5px; width: 7px; height: 7px; border-radius: 50%; background: var(--x-amber); }
       .x-notes small { display: block; color: var(--x-mute); font-family: var(--x-mono); margin-bottom: 2px; }
 
+      /* estimator */
+      .x-est { border: 1px solid var(--x-line); border-radius: var(--r-l); background: var(--x-bg2); padding: clamp(20px, 4vw, 48px); display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 5vw, 64px); }
+      .x-est__in { display: grid; gap: 22px; align-content: start; }
+      .x-est__cap { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; }
+      .x-est input[type="range"] { width: 100%; min-height: var(--tap); accent-color: var(--x-amber); }
+      .x-seg { display: flex; flex-wrap: wrap; gap: 8px; }
+      .x-chipb { min-height: var(--tap); padding: 0 16px; border-radius: var(--r-pill); border: 1px solid var(--x-line2); background: transparent; color: var(--x-zinc); font: var(--type-label); cursor: pointer; transition: background var(--dur-quick), color var(--dur-quick), border-color var(--dur-quick); }
+      .x-chipb:hover { border-color: var(--x-zinc); color: var(--x-text); }
+      .x-chipb[aria-pressed="true"] { background: var(--x-amber); border-color: var(--x-amber); color: var(--x-amber-ink); }
+      .x-est__out { display: grid; gap: 18px; align-content: start; border-left: 1px solid var(--x-line); padding-left: clamp(24px, 5vw, 64px); }
+      .x-est__fig { font-weight: var(--weight-bold); font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; color: var(--x-amber); }
+      .x-est__word { font: var(--type-heading); color: var(--x-text); }
+      .x-est__rows { margin: 0; display: grid; }
+      .x-est__rows div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--x-line); font: var(--type-body); }
+      .x-est__rows dt { color: var(--x-mute); }
+      .x-est__rows dd { margin: 0; font-family: var(--x-mono); text-align: right; }
+      .x-est__rows .x-tot { font: var(--type-label); }
+      .x-est__rows .x-tot dd { color: var(--x-amber); }
+      @media (max-width: 860px) { .x-est { grid-template-columns: 1fr; } .x-est__out { border-left: 0; padding-left: 0; border-top: 1px solid var(--x-line); padding-top: 24px; } }
+
+      /* projects */
+      .x-filt { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+      .x-pj { columns: 3 280px; column-gap: 16px; }
+      .x-pj__it { break-inside: avoid; margin: 0 0 16px; position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--x-line); border-radius: var(--r-l); overflow: hidden; background: var(--x-bg2); cursor: zoom-in; color: var(--x-text); text-align: left; }
+      .x-pj__it[hidden] { display: none; }
+      .x-pj__it img { display: block; width: 100%; aspect-ratio: var(--ar, 1); object-fit: cover; transition: transform 900ms var(--ease-out); }
+      .x-pj__it:hover img, .x-pj__it:focus-visible img { transform: scale(1.06); }
+      .x-pj__it span { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 16px 14px; font: var(--type-small); background: linear-gradient(transparent, rgb(12 13 15 / 0.85)); display: grid; gap: 2px; }
+      .x-pj__it small { font: var(--type-caption); font-family: var(--x-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--x-amber); }
+      .x-lb { position: fixed; inset: 0; z-index: 90; background: rgb(8 9 10 / 0.94); display: grid; grid-template-rows: 1fr auto; place-items: center; padding: 64px 72px 24px; opacity: 0; pointer-events: none; transition: opacity 300ms; }
+      .x-lb.is-on { opacity: 1; pointer-events: auto; }
+      .x-lb__img { display: grid; place-items: center; width: 100%; height: 100%; min-height: 0; }
+      .x-lb__img img { max-width: 100%; max-height: calc(100svh - 140px); object-fit: contain; border-radius: var(--r-m); }
+      .x-lb__cap { font: var(--type-small); color: var(--x-zinc); text-align: center; padding-top: 14px; }
+      .x-lb .x-x { position: absolute; background: rgb(12 13 15 / 0.6); }
+      .x-lb__close { top: 16px; right: 16px; } .x-lb__prev { left: 16px; top: 50%; } .x-lb__next { right: 16px; top: 50%; }
+      @media (max-width: 640px) { .x-lb { padding: 64px 12px 24px; } .x-lb__prev, .x-lb__next { top: auto; bottom: 12px; } }
+
+      /* footer badge */
+      .x-foot__r { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: flex-end; }
+      .x-dev { display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); padding: 0 18px; border-radius: var(--r-pill); border: 1px solid var(--x-amber); background: #2a2114; color: var(--x-amber); font: var(--type-small); text-decoration: none; transition: background var(--dur-quick); }
+      .x-dev:hover { background: #3a2c18; }
+      .x-dev b { color: #fff; font-weight: var(--weight-bold); }
+
       .x-btn--sm, .x-mv { min-height: var(--tap); }
       .x-kc__t { min-height: var(--tap); }
       .x-tbl th button { min-height: var(--tap); box-sizing: border-box; display: flex; align-items: center; }
@@ -340,16 +385,16 @@
         .x-cursor { display: none; }
       }
     </style>
-  <link rel="icon" href="pentax-logo.png"></head>
+  </head>
   <body>
     <header class="x-hdr" id="hdr">
       <div class="x-hdr__in">
         <a class="x-mark" href="#top" aria-label="Pentax Ferro Incorporate, home">
-          <img src="pentax-logo.png" alt="" width="34" height="36" style="display:block;width:34px;height:auto" aria-hidden="true">
+          <img src="pentax-logo.png" alt="" width="32" height="34" />
           <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
         </a>
         <nav class="x-nav" aria-label="Main">
-          <a href="#solutions">Solutions</a><a href="#process">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#contact">Contact</a><a href="#crm">CRM</a>
+          <a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#contact">Contact</a><a href="#crm">CRM</a>
         </nav>
         <a class="x-btn x-btn--amber x-mag" href="#quote">Request a Quote</a>
       </div>
@@ -425,8 +470,38 @@
             <article class="x-card x-rv" tabindex="0"><p class="x-card__n"><span>—</span><span>Your project</span></p><h3>Need a structure we haven't listed?</h3><div class="x-card__rev"><div><p>Send the load, span and site. Our design team will come back with a STAAD-checked proposal.</p><p><a class="x-btn x-btn--sm" href="#quote" style="margin-top:14px">Request a Quote</a></p></div></div></article>
           </div>
         </section>
+
+        <section class="x-sec" id="estimator" aria-labelledby="t-est">
+          <p class="x-lbl"><b>03</b><span>Estimator</span><span>Solar structure cost</span></p>
+          <div class="x-grid" style="margin-bottom:48px">
+            <h2 class="x-title" id="t-est" style="grid-column:1/span 8">Price your structure in ten seconds.</h2>
+            <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">Indicative ₹/W bands from Pentax's own listed prices, adjusted for the site's wind zone.</p>
+          </div>
+          <div class="x-est x-rv">
+            <div class="x-est__in">
+              <div class="x-field"><label for="e-kw">Plant capacity, kW</label>
+                <div class="x-est__cap"><input class="x-in x-in--box" id="e-kw" type="number" min="1" max="5000" step="1" value="100" inputmode="numeric" /><input id="e-kws" type="range" min="1" max="5000" step="1" value="100" aria-label="Plant capacity slider, kW" /></div></div>
+              <div class="x-field"><label for="e-type">Structure type</label><select class="x-in x-in--box" id="e-type">
+                <option value="4.5">Rooftop standard</option><option value="6.5">Elevated rooftop</option><option value="3">Ground mounted</option><option value="10">Carport</option><option value="11">Custom high-wind</option></select></div>
+              <div class="x-field"><span class="x-lab" id="e-wl">Wind zone</span><div class="x-seg" id="e-wind" role="group" aria-labelledby="e-wl">
+                <button class="x-chipb" type="button" data-m="1" aria-pressed="true">120 km/h</button><button class="x-chipb" type="button" data-m="1.08" aria-pressed="false">150 km/h</button><button class="x-chipb" type="button" data-m="1.15" aria-pressed="false">180 km/h</button></div></div>
+            </div>
+            <div class="x-est__out" aria-live="polite">
+              <div><p class="x-lab">Estimated structure cost, before GST</p><p class="x-est__fig" id="e-cost">₹0</p><p class="x-est__word" id="e-word"></p></div>
+              <dl class="x-est__rows">
+                <div><dt>Rate used</dt><dd id="e-rate">—</dd></div>
+                <div><dt>Approx. steel weight</dt><dd id="e-steel">—</dd></div>
+                <div><dt>GST 18%</dt><dd id="e-gst">—</dd></div>
+                <div class="x-tot"><dt>Total incl. GST</dt><dd id="e-tot">—</dd></div>
+              </dl>
+              <p class="x-muted" style="font:var(--type-small)">Indicative only. Final price after site survey and STAAD design.</p>
+              <div><button class="x-btn x-btn--amber x-mag" type="button" id="e-quote">Get exact quote <svg class="x-arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+            </div>
+          </div>
+        </section>
+
         <section class="x-sec" id="process" aria-labelledby="t-process">
-          <p class="x-lbl"><b>03</b><span>Process</span><span>From site to service</span></p>
+          <p class="x-lbl"><b>04</b><span>Process</span><span>From site to service</span></p>
           <div class="x-grid" style="margin-bottom:56px">
             <h2 class="x-title" id="t-process" style="grid-column:1/span 8">Every project runs the same five stages.</h2>
             <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">Design, fabrication and galvanizing stay in one team, so what is simulated is what gets built.</p>
@@ -440,8 +515,25 @@
           </ol>
         </section>
 
+        <section class="x-sec" id="projects" aria-labelledby="t-projects">
+          <p class="x-lbl"><b>05</b><span>Projects</span><span>From the field</span></p>
+          <h2 class="x-title" id="t-projects" style="margin-bottom:40px">Installed, loaded and standing.</h2>
+          <div class="x-filt" role="group" aria-label="Filter by sector">
+            <button class="x-chipb" type="button" data-f="all" aria-pressed="true">All</button><button class="x-chipb" type="button" data-f="Solar" aria-pressed="false">Solar</button><button class="x-chipb" type="button" data-f="Cable support" aria-pressed="false">Cable support</button><button class="x-chipb" type="button" data-f="Infrastructure" aria-pressed="false">Infrastructure</button>
+          </div>
+          <div class="x-pj" id="pj">
+            <button class="x-pj__it" type="button" data-s="Solar" style="--ar:4/5"><img src="rooftop-panels.jpg" alt="Elevated rooftop MMS with panels, Mumbai" loading="lazy" /><span><small>Solar</small>Elevated rooftop MMS, Mumbai</span></button>
+            <button class="x-pj__it" type="button" data-s="Solar"><img src="rooftop-structure.jpg" alt="Elevated rooftop structure on RCC pedestals, Mumbai" loading="lazy" /><span><small>Solar</small>Elevated rooftop structure with RCC pedestals, Mumbai</span></button>
+            <button class="x-pj__it" type="button" data-s="Solar" style="--ar:4/5"><img src="rooftop-install.jpg" alt="Crew installing a structure on a high-rise rooftop" loading="lazy" /><span><small>Solar</small>Installation in progress, high-rise rooftop</span></button>
+            <button class="x-pj__it" type="button" data-s="Solar" style="--ar:1200/607"><img src="long-span.jpg" alt="Long-span galvanized rooftop structure" loading="lazy" /><span><small>Solar</small>Long-span rooftop structure</span></button>
+            <button class="x-pj__it" type="button" data-s="Cable support" style="--ar:4/5"><img src="cable-tray.jpg" alt="Perforated cable tray run in a commercial building" loading="lazy" /><span><small>Cable support</small>Perforated cable tray run, commercial building</span></button>
+            <button class="x-pj__it" type="button" data-s="Infrastructure"><img src="walkway-wtp.jpg" alt="Galvanized walkway at a water treatment plant" loading="lazy" /><span><small>Infrastructure</small>Galvanized walkway, water treatment plant</span></button>
+          </div>
+          <p class="x-mq__cap">Photographs from Pentax Ferro installations.</p>
+        </section>
+
         <section class="x-sec" id="plant" aria-labelledby="t-plant">
-          <p class="x-lbl"><b>04</b><span>Plant</span><span>Wada, Dist. Palghar</span></p>
+          <p class="x-lbl"><b>06</b><span>Plant</span><span>Wada, Dist. Palghar</span></p>
           <div class="x-plant">
             <figure class="x-rv"><img src="plant-galvanizing.jpg" alt="Galvanized cable trays and gratings stacked in the factory" loading="lazy" /><figcaption>Galvanized cable trays and gratings, Wada works</figcaption></figure>
             <div>
@@ -457,7 +549,7 @@
         </section>
 
         <section class="x-sec" id="clients" aria-labelledby="t-clients">
-          <p class="x-lbl"><b>05</b><span>Trusted by</span><span>Clients and consultants</span></p>
+          <p class="x-lbl"><b>07</b><span>Trusted by</span><span>Clients and consultants</span></p>
           <h2 class="x-title" id="t-clients" style="margin-bottom:48px">Specified by India's toughest buyers.</h2>
           <div class="x-mq"><div class="x-mq__track"><ul aria-label="Clients">
             <li>NTPC</li><li>PGCIL</li><li>ONGC</li><li>BARC</li><li>BHEL</li><li>EIL</li><li>Indian Navy</li><li>MES</li><li>BPCL</li><li>HPCL</li><li>IOCL</li><li>CPWD</li><li>Goa Shipyard</li><li>MCGM</li><li>MMRDA</li><li>MSRDC</li><li>DMRC</li><li>MMRCL</li><li>MDL</li><li>JNPT</li><li>Indian Railways</li><li>Mahanagar Gas</li><li>Reliance Industries</li><li>Tata Projects</li><li>Tata Power Solar</li><li>L&amp;T</li><li>Mahindra Susten</li><li>Shapoorji</li><li>Hiranandani</li><li>Bechtel</li><li>ABB</li><li>Siemens</li><li>Hyundai Heavy Industries</li><li>Samsung Engineering</li>
@@ -469,7 +561,7 @@
         </section>
 
         <section class="x-sec" id="company" aria-labelledby="t-company">
-          <p class="x-lbl"><b>06</b><span>Leadership</span><span>A Jenco Group company</span></p>
+          <p class="x-lbl"><b>08</b><span>Leadership</span><span>A Jenco Group company</span></p>
           <h2 class="x-title" id="t-company" style="margin-bottom:48px">Over a century of steel experience at the table.</h2>
           <div class="x-team">
             <article class="x-person x-person--lead x-rv"><div class="x-mono-c" aria-hidden="true">RK</div><p class="x-person__role">CEO</p><h3>Rajeev Ravi Kandhari</h3><ul><li>MBA, Mumbai; Diploma in New &amp; Emerging Business Strategies, IIM Ahmedabad</li><li>30 years in structural steel</li><li>Core committee member, BIS MTD 24 (surface coatings &amp; corrosion protection)</li><li>Associated with ILZDA and the Galvanizers Association of Australia</li><li>Patented GBARZ zinc-coated rebars</li><li>Published in Engineering Chronicles, Minerals &amp; Metals Review, Indian Express</li></ul></article>
@@ -480,7 +572,7 @@
         </section>
 
         <section class="x-sec" id="quality" aria-labelledby="t-quality">
-          <p class="x-lbl"><b>07</b><span>Quality</span><span>Certified systems</span></p>
+          <p class="x-lbl"><b>09</b><span>Quality</span><span>Certified systems</span></p>
           <div class="x-grid" style="margin-bottom:48px">
             <h2 class="x-title" id="t-quality" style="grid-column:1/span 8">Built to the standard, then tested against it.</h2>
             <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">BIS-approved steels, galvanizing per BIS, and every structure validated in STAAD Pro.</p>
@@ -515,7 +607,7 @@
           </div>
         </section>
         <section class="x-sec" id="crm" aria-labelledby="t-crm">
-          <p class="x-lbl"><b>08</b><span>CRM</span><span>Pentax Command</span></p>
+          <p class="x-lbl"><b>10</b><span>CRM</span><span>Pentax Command</span></p>
           <div class="x-grid" style="margin-bottom:40px">
             <h2 class="x-title" id="t-crm" style="grid-column:1/span 8">Every enquiry, from first call to won order.</h2>
             <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">Quote requests above land here as new leads. Data lives in this browser tab only: export a CSV before closing, import it to pick up again.</p>
@@ -570,7 +662,7 @@
         <aside class="x-drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" aria-hidden="true"></aside>
 
         <section class="x-sec" id="contact" aria-labelledby="t-contact">
-          <p class="x-lbl"><b>09</b><span>Contact</span><span>Mumbai · Wada</span></p>
+          <p class="x-lbl"><b>11</b><span>Contact</span><span>Mumbai · Wada</span></p>
           <h2 class="x-title" id="t-contact" style="margin-bottom:48px">Talk to the people who build it.</h2>
           <div class="x-contact">
             <div><p class="x-lab">Registered office</p><address>801, 8th Floor, Palm Spring Centre, Link Road, Malad West, Mumbai 400064</address><p class="x-lab" style="margin-top:16px">Works</p><address>Gat No. 11/12, Village Khupri, Khanivali Road, Wada, Dist. Palghar, Maharashtra</address></div>
@@ -582,16 +674,20 @@
       <footer class="x-foot">
         <div style="display:grid;gap:20px">
           <a class="x-mark" href="#top" aria-label="Pentax Ferro Incorporate, back to top">
-            <img src="pentax-logo.png" alt="" width="34" height="36" style="display:block;width:34px;height:auto" aria-hidden="true">
+            <img src="pentax-logo.png" alt="" width="32" height="34" />
             <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
           </a>
-          <nav class="x-foot__links" aria-label="Footer"><a href="#solutions">Solutions</a><a href="#process">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#quote">Quote</a><a href="#crm">CRM</a><a href="#contact">Contact</a></nav>
+          <nav class="x-foot__links" aria-label="Footer"><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#quote">Quote</a><a href="#crm">CRM</a><a href="#contact">Contact</a></nav>
           <p>© Pentax Ferro Incorporate · A Jenco Group company · GSTIN 27AEIPK1060Q1Z6</p>
         </div>
-        <p style="display:flex;flex-wrap:wrap;align-items:center;gap:14px">Concept redesign proposal.<a href="https://github.com/dev-thakur77" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:1px solid rgba(242,163,58,.55);border-radius:999px;color:#F2A33A;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none"><span style="width:6px;height:6px;border-radius:50%;background:#F2A33A"></span>Built by : <b style="color:#fff;letter-spacing:.08em">Dev Thakur</b></a></p>
+        <div class="x-foot__r"><p>Concept redesign proposal.</p><a class="x-dev" href="https://github.com/dev-thakur77" target="_blank" rel="noopener">Built by : <b>Dev Thakur</b></a></div>
       </footer>
     </div>
     <a class="x-wa" href="https://wa.me/918424022515" target="_blank" rel="noopener" aria-label="Chat on WhatsApp, +91 84240 22515"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+    <div class="x-lb" id="lb" role="dialog" aria-modal="true" aria-label="Project photo" aria-hidden="true">
+      <div class="x-lb__img" id="lb-img"></div><p class="x-lb__cap" id="lb-cap"></p>
+      <button class="x-x x-lb__close" type="button" aria-label="Close" data-lb="0">×</button><button class="x-x x-lb__prev" type="button" aria-label="Previous photo" data-lb="-1">‹</button><button class="x-x x-lb__next" type="button" aria-label="Next photo" data-lb="1">›</button>
+    </div>
     <div class="x-toast" id="toast" role="status" aria-live="polite"></div>
     <div class="x-cursor" id="cursor" aria-hidden="true"></div>
     <script src="hark.js"></script>
@@ -870,7 +966,7 @@
           if (f || row.length) { row.push(f); rows.push(row); }
           return rows.filter(function (r) { return r.some(function (x) { return x !== ""; }); });
         }
-        $("#c-imp").addEventListener("click", function () { $("#c-file").click(); });
+        $("#c-imp").addEventListener("click", function () { toast("Choose a CSV file exported from Pentax Command"); $("#c-file").click(); });
         $("#c-file").addEventListener("change", function (e) {
           var file = e.target.files[0]; if (!file) return; var rd = new FileReader();
           rd.onload = function () {
@@ -899,6 +995,53 @@
           ["q-name", "q-company", "q-phone", "q-email", "q-loc", "q-qty", "q-msg"].forEach(function (id) { $("#" + id).value = ""; });
           toast("Thank you — request received. Added to Pentax Command as a new lead.");
         });
+
+        /* estimator */
+        var eKw = $("#e-kw"), eKws = $("#e-kws"), eType = $("#e-type"), wind = 1, shown = { c: 0, s: 0, g: 0 }, eRaf;
+        function words(v) { return v >= 1e7 ? "≈ ₹" + (v / 1e7).toFixed(2) + " crore" : v >= 1e5 ? "≈ ₹" + (v / 1e5).toFixed(2) + " lakh" : ""; }
+        function kg(v) { return v >= 1000 ? (v / 1000).toLocaleString("en-IN", { maximumFractionDigits: 1 }) + " t" : Math.round(v).toLocaleString("en-IN") + " kg"; }
+        function est() {
+          var kw = Math.min(5000, Math.max(1, +eKw.value || 1)), rate = +eType.value * wind, t = eType.options[eType.selectedIndex].text;
+          var to = { c: kw * 1000 * rate, s: kw * 45 * (/Elevated|Carport/.test(t) ? 1.3 : 1) };
+          to.g = to.c * 0.18;
+          $("#e-rate").textContent = "₹" + rate.toFixed(2) + "/W" + (wind > 1 ? " (₹" + (+eType.value).toFixed(1) + " × " + wind.toFixed(2) + ")" : "");
+          $("#e-word").textContent = words(to.c); $("#e-tot").textContent = inr(to.c + to.g) + " " + words(to.c + to.g).replace("≈ ", "· ");
+          var from = { c: shown.c, s: shown.s, g: shown.g }, t0 = performance.now(), d = RM ? 0 : 600;
+          cancelAnimationFrame(eRaf);
+          (function step(n) { var p = d ? Math.min(1, (n - t0) / d) : 1, e = 1 - Math.pow(1 - p, 3);
+            ["c", "s", "g"].forEach(function (k) { shown[k] = from[k] + (to[k] - from[k]) * e; });
+            $("#e-cost").textContent = inr(shown.c); $("#e-steel").textContent = kg(shown.s); $("#e-gst").textContent = inr(shown.g);
+            if (p < 1) eRaf = requestAnimationFrame(step); })(t0);
+        }
+        eKw.addEventListener("input", function () { if (eKw.value) eKws.value = Math.min(5000, Math.max(1, +eKw.value)); est(); });
+        eKw.addEventListener("change", function () { eKw.value = Math.min(5000, Math.max(1, Math.round(+eKw.value || 1))); est(); });
+        eKws.addEventListener("input", function () { eKw.value = eKws.value; est(); });
+        eType.addEventListener("change", est);
+        $$("#e-wind button").forEach(function (b) { b.addEventListener("click", function () { wind = +b.dataset.m; $$("#e-wind button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); est(); }); });
+        $("#e-quote").addEventListener("click", function () {
+          var t = eType.options[eType.selectedIndex].text, kw = Math.min(5000, Math.max(1, Math.round(+eKw.value || 1)));
+          $("#q-product").value = { "Ground mounted": PRODUCTS[0], "Carport": PRODUCTS[4] }[t] || PRODUCTS[1];
+          $("#q-qty").value = kw.toLocaleString("en-IN") + " kW";
+          if (!$("#q-msg").value.trim()) $("#q-msg").value = "From the estimator: " + t + ", " + $("#e-wind [aria-pressed=true]").textContent + " wind zone, indicative " + $("#e-cost").textContent + " + GST.";
+          $("#quote").scrollIntoView({ behavior: RM ? "auto" : "smooth" }); setTimeout(function () { $("#q-name").focus({ preventScroll: true }); }, RM ? 0 : 700);
+        });
+        est();
+
+        /* projects: filter + lightbox */
+        var items = $$(".x-pj__it"), lb = $("#lb"), lbI = -1, lbFrom;
+        $$(".x-filt button").forEach(function (b) { b.addEventListener("click", function () {
+          var f = b.dataset.f; $$(".x-filt button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+          items.forEach(function (it) { it.hidden = f !== "all" && it.dataset.s !== f; });
+        }); });
+        function vis() { return items.filter(function (it) { return !it.hidden; }); }
+        function lbShow(i) { var v = vis(); lbI = (i + v.length) % v.length; var it = v[lbI], box = $("#lb-img"); box.innerHTML = "";
+          var im = it.querySelector("img").cloneNode(true); im.removeAttribute("loading"); box.append(im);
+          $("#lb-cap").textContent = it.querySelector("span").lastChild.textContent + " · " + (lbI + 1) + " / " + v.length; }
+        function lbClose() { lb.classList.remove("is-on"); lb.setAttribute("aria-hidden", "true"); lbI = -1; if (lbFrom) lbFrom.focus(); }
+        items.forEach(function (it) { it.addEventListener("click", function () { lbFrom = it; lbShow(vis().indexOf(it)); lb.classList.add("is-on"); lb.setAttribute("aria-hidden", "false"); $(".x-lb__close").focus(); }); });
+        $$("[data-lb]").forEach(function (b) { b.addEventListener("click", function () { var d = +b.dataset.lb; if (d) lbShow(lbI + d); else lbClose(); }); });
+        lb.addEventListener("click", function (e) { if (e.target === lb || e.target.id === "lb-img") lbClose(); });
+        addEventListener("keydown", function (e) { if (lbI < 0) return; if (e.key === "Escape") lbClose(); else if (e.key === "ArrowLeft") lbShow(lbI - 1); else if (e.key === "ArrowRight") lbShow(lbI + 1); });
 
         render(); calc();
       })();
