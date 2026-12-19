@@ -394,7 +394,7 @@
           <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
         </a>
         <nav class="x-nav" aria-label="Main">
-          <a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#contact">Contact</a><a href="#crm">CRM</a>
+          <a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#contact">Contact</a>
         </nav>
         <a class="x-btn x-btn--amber x-mag" href="#quote">Request a Quote</a>
       </div>
@@ -606,7 +606,7 @@
             </div>
           </div>
         </section>
-        <section class="x-sec" id="crm" aria-labelledby="t-crm">
+        <section class="x-sec" id="crm" hidden aria-labelledby="t-crm">
           <p class="x-lbl"><b>10</b><span>CRM</span><span>Pentax Command</span></p>
           <div class="x-grid" style="margin-bottom:40px">
             <h2 class="x-title" id="t-crm" style="grid-column:1/span 8">Every enquiry, from first call to won order.</h2>
@@ -677,7 +677,7 @@
             <img src="pentax-logo.png" alt="" width="32" height="34" />
             <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
           </a>
-          <nav class="x-foot__links" aria-label="Footer"><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#quote">Quote</a><a href="#crm">CRM</a><a href="#contact">Contact</a></nav>
+          <nav class="x-foot__links" aria-label="Footer"><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#quote">Quote</a><a href="crm.html" rel="nofollow">Staff</a><a href="#contact">Contact</a></nav>
           <p>© Pentax Ferro Incorporate · A Jenco Group company · GSTIN 27AEIPK1060Q1Z6</p>
         </div>
         <div class="x-foot__r"><p>Concept redesign proposal.</p><a class="x-dev" href="https://github.com/dev-thakur77" target="_blank" rel="noopener">Built by : <b>Dev Thakur</b></a></div>
@@ -993,7 +993,9 @@
           var l = { id: nid(), name: (qty ? qty + " " : "") + product.replace(/^Solar — /, "Solar ") + (company ? ", " + company : loc ? ", " + loc : ""), company: company || "—", contact: v("q-name"), phone: v("q-phone"), email: v("q-email"), product: product, location: loc, qty: qty, stage: "New", value: 0, assignee: OWNERS[0], followUp: addDays(1), created: TODAY, notes: [{ d: TODAY, t: "Quote request from website." + (v("q-msg") ? " Message: " + v("q-msg") : "") }] };
           leads.unshift(l); render();
           ["q-name", "q-company", "q-phone", "q-email", "q-loc", "q-qty", "q-msg"].forEach(function (id) { $("#" + id).value = ""; });
-          toast("Thank you — request received. Added to Pentax Command as a new lead.");
+          var wa = "New enquiry from website%0AName: " + encodeURIComponent(l.contact) + "%0ACompany: " + encodeURIComponent(company) + "%0APhone: " + encodeURIComponent(l.phone) + "%0AEmail: " + encodeURIComponent(l.email) + "%0AProduct: " + encodeURIComponent(product) + "%0ALocation: " + encodeURIComponent(loc) + "%0ACapacity: " + encodeURIComponent(qty);
+          if (!document.body.classList.contains("is-crm")) window.open("https://wa.me/918424022515?text=" + wa, "_blank", "noopener");
+          toast("Thank you — request received. Our team will reply shortly.");
         });
 
         /* estimator */
