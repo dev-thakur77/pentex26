@@ -3,6 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Pentax Ferro Incorporate — hot-dip galvanized solar mounting structures, cable trays and steel sections. Made at our Wada works since 2006. Request a quote in minutes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Pentax Ferro Incorporate" />
+    <meta property="og:title" content="Pentax Ferro Incorporate — Galvanized steel that outlasts the sun" />
+    <meta property="og:description" content="Solar mounting structures, cable trays and steel sections, hot-dip galvanized at our own plant in Wada since 2006. Get a quote today." />
+    <meta property="og:url" content="https://dev-thakur77.github.io/pentex26/" />
+    <meta property="og:image" content="https://dev-thakur77.github.io/pentex26/og-image.jpg" />
+    <meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dev-thakur77.github.io/pentex26/og-image.jpg" />
+    <link rel="icon" type="image/png" href="pentax-logo.png" />
     <title>Pentax Ferro Incorporate — Hot-dip galvanized steel, Mumbai</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -43,7 +54,23 @@
       .x-nav { display: flex; gap: 4px; margin-left: auto; }
       .x-nav a { font: var(--type-label); color: var(--x-zinc); text-decoration: none; padding: 12px 12px; border-radius: var(--r-pill); }
       .x-nav a:hover { color: var(--x-text); background: rgb(236 238 240 / 0.06); }
-      @media (max-width: 960px) { .x-nav { display: none; } .x-hdr__in .x-btn { margin-left: auto; } }
+      .x-burger { display: none; width: 48px; height: 48px; border: 1px solid var(--x-line2); border-radius: 12px; background: rgb(12 13 15 / 0.6); color: var(--x-text, #eceef0); align-items: center; justify-content: center; cursor: pointer; flex: none; }
+      .x-burger span, .x-burger span::before, .x-burger span::after { display: block; width: 20px; height: 2px; background: currentColor; border-radius: 2px; position: relative; transition: transform .25s, background .25s; }
+      .x-burger span::before, .x-burger span::after { content: ""; position: absolute; left: 0; }
+      .x-burger span::before { top: -6px; } .x-burger span::after { top: 6px; }
+      .x-hdr.is-open .x-burger span { background: transparent; }
+      .x-hdr.is-open .x-burger span::before { transform: translateY(6px) rotate(45deg); }
+      .x-hdr.is-open .x-burger span::after { transform: translateY(-6px) rotate(-45deg); }
+      @media (max-width: 960px) {
+        .x-burger { display: inline-flex; }
+        .x-hdr__in { gap: 12px; }
+        .x-hdr__in .x-btn { margin-left: auto; padding: 0 16px; }
+        .x-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; margin: 0; padding: 8px var(--gutter) 20px; background: rgb(12 13 15 / 0.97); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border-bottom: 1px solid var(--x-line2); }
+        .x-hdr.is-open .x-nav { display: flex; }
+        .x-hdr.is-open { background: rgb(12 13 15 / 0.97); }
+        .x-nav a { font-size: 18px; padding: 16px 4px; border-radius: 0; border-bottom: 1px solid var(--x-line); color: var(--x-text, #eceef0); }
+      }
+      @media (max-width: 420px) { .x-mark__t span { display: none; } .x-hdr__in .x-btn { font-size: 14px; } }
 
       /* buttons */
       .x-btn { display: inline-flex; align-items: center; gap: 10px; min-height: var(--tap); padding: 0 22px; border-radius: var(--r-pill); font: var(--type-label); text-decoration: none; cursor: pointer; border: 1px solid var(--x-line2); background: transparent; color: var(--x-text); transition: background var(--dur-quick), color var(--dur-quick), border-color var(--dur-quick), transform 400ms var(--ease-out); white-space: nowrap; }
@@ -393,10 +420,11 @@
           <img src="pentax-logo.png" alt="" width="32" height="34" />
           <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
         </a>
-        <nav class="x-nav" aria-label="Main">
+        <nav class="x-nav" id="main-nav" aria-label="Main">
           <a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#contact">Contact</a>
         </nav>
         <a class="x-btn x-btn--amber x-mag" href="#quote">Request a Quote</a>
+        <button class="x-burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span></button>
       </div>
     </header>
 
@@ -606,61 +634,6 @@
             </div>
           </div>
         </section>
-        <section class="x-sec" id="crm" hidden aria-labelledby="t-crm">
-          <p class="x-lbl"><b>10</b><span>CRM</span><span>Pentax Command</span></p>
-          <div class="x-grid" style="margin-bottom:40px">
-            <h2 class="x-title" id="t-crm" style="grid-column:1/span 8">Every enquiry, from first call to won order.</h2>
-            <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">Quote requests above land here as new leads. Data lives in this browser tab only: export a CSV before closing, import it to pick up again.</p>
-          </div>
-          <div class="x-crm x-rv">
-            <div class="x-crm__bar">
-              <h3>Pentax Command</h3><span class="x-tag">Demo data</span>
-              <div class="x-crm__acts">
-                <button class="x-btn x-btn--sm" type="button" id="c-new">New lead</button>
-                <button class="x-btn x-btn--sm" type="button" id="c-exp">Export CSV</button>
-                <button class="x-btn x-btn--sm" type="button" id="c-imp">Import CSV</button>
-                <input type="file" id="c-file" accept=".csv,text/csv" hidden />
-              </div>
-            </div>
-            <div class="x-kpis">
-              <div class="x-kpi"><span class="x-lab">Total leads</span><b id="k-total">0</b></div>
-              <div class="x-kpi"><span class="x-lab">Pipeline value</span><b id="k-pipe">₹0</b></div>
-              <div class="x-kpi"><span class="x-lab">Won value</span><b id="k-won">₹0</b></div>
-              <div class="x-kpi"><span class="x-lab">Conversion</span><b id="k-conv">0%</b></div>
-            </div>
-            <div class="x-board" id="board" aria-label="Pipeline"></div>
-            <div class="x-crm__split">
-              <div class="x-panel">
-                <h4><span>All leads</span><span class="x-muted" id="t-count"></span></h4>
-                <div class="x-filters">
-                  <input class="x-in x-in--box" id="f-q" type="search" placeholder="Search lead, company, location" aria-label="Search leads" />
-                  <select class="x-in x-in--box" id="f-prod" aria-label="Filter by product"><option value="">All products</option></select>
-                  <select class="x-in x-in--box" id="f-stage" aria-label="Filter by stage"><option value="">All stages</option></select>
-                </div>
-                <div class="x-tbl-wrap"><table class="x-tbl"><thead><tr>
-                  <th data-k="name"><button type="button">Lead</button></th><th data-k="product"><button type="button">Product</button></th><th data-k="stage"><button type="button">Stage</button></th><th data-k="value"><button type="button">Value</button></th><th data-k="assignee"><button type="button">Owner</button></th><th data-k="followUp"><button type="button">Follow-up</button></th>
-                </tr></thead><tbody id="tbody"></tbody></table></div>
-              </div>
-              <div style="display:grid;gap:20px">
-                <div class="x-panel"><h4><span>Follow-ups due</span><span class="x-muted">Next 7 days</span></h4><ul class="x-due" id="due"></ul></div>
-                <div class="x-panel">
-                  <h4><span>Quick quote</span><span class="x-muted">GST 18%</span></h4>
-                  <div class="x-calc">
-                    <div class="x-field x-field--full"><label for="cq-lead">Lead</label><select class="x-in x-in--box" id="cq-lead"></select></div>
-                    <div class="x-field x-field--full"><label for="cq-w">Structure weight, kg</label><input class="x-in x-in--box" id="cq-w" type="number" min="0" value="18000" /></div>
-                    <div class="x-field"><label for="cq-r">Steel ₹/kg</label><input class="x-in x-in--box" id="cq-r" type="number" min="0" value="78" /></div>
-                    <div class="x-field"><label for="cq-g">Galvanizing ₹/kg</label><input class="x-in x-in--box" id="cq-g" type="number" min="0" value="22" /></div>
-                    <div class="x-calc__out" aria-live="polite"><div><span>Subtotal</span><span id="cq-sub">—</span></div><div><span>GST 18%</span><span id="cq-gst">—</span></div><div class="x-tot"><span>Total</span><span id="cq-tot">—</span></div></div>
-                    <button class="x-btn x-btn--amber x-btn--sm x-field--full" type="button" id="cq-write" style="justify-content:center">Write value to lead</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <div class="x-scrim" id="scrim"></div>
-        <aside class="x-drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" aria-hidden="true"></aside>
-
         <section class="x-sec" id="contact" aria-labelledby="t-contact">
           <p class="x-lbl"><b>11</b><span>Contact</span><span>Mumbai · Wada</span></p>
           <h2 class="x-title" id="t-contact" style="margin-bottom:48px">Talk to the people who build it.</h2>
@@ -677,7 +650,7 @@
             <img src="pentax-logo.png" alt="" width="32" height="34" />
             <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
           </a>
-          <nav class="x-foot__links" aria-label="Footer"><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#quote">Quote</a><a href="crm.html" rel="nofollow">Staff</a><a href="#contact">Contact</a></nav>
+          <nav class="x-foot__links" aria-label="Footer"><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#quote">Quote</a><a href="#contact">Contact</a></nav>
           <p>© Pentax Ferro Incorporate · A Jenco Group company · GSTIN 27AEIPK1060Q1Z6</p>
         </div>
         <div class="x-foot__r"><p>Concept redesign proposal.</p><a class="x-dev" href="https://github.com/dev-thakur77" target="_blank" rel="noopener">Built by : <b>Dev Thakur</b></a></div>
@@ -710,6 +683,11 @@
         var hdr = $("#hdr");
         function onScroll() { hdr.classList.toggle("is-scrolled", scrollY > 24); }
         addEventListener("scroll", onScroll, { passive: true }); onScroll();
+        var burger = $("#burger");
+        function setMenu(on) { hdr.classList.toggle("is-open", on); burger.setAttribute("aria-expanded", on); burger.setAttribute("aria-label", on ? "Close menu" : "Open menu"); }
+        burger.addEventListener("click", function () { setMenu(!hdr.classList.contains("is-open")); });
+        $$("#main-nav a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+        addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
 
         /* hero words */
         $$("[data-words]").forEach(function (el) {
@@ -768,7 +746,6 @@
         var toastT;
         function toast(msg) { var t = $("#toast"); t.textContent = msg; t.classList.add("is-on"); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove("is-on"); }, 3600); }
 
-        /* ---------- CRM ---------- */
         var PRODUCTS = ["Solar — Ground mounted", "Solar — Rooftop (PENTA SOLAR)", "Solar — Industrial shed strut-rail", "Solar — Ballasted", "Solar — Carport", "Cable trays, fittings & supports", "Roll formed sections", "Gratings, stair treads & covers", "Customised fabrications", "GBARZ zinc-coated rebars"];
         var STAGES = ["New", "Contacted", "Site Survey", "Quotation Sent", "Negotiation", "Won", "Lost"];
         var OWNERS = ["Arvind Bhavsar", "Rubina", "Ramdas Sonawane"];
@@ -781,220 +758,20 @@
         function inr(v) { return "₹" + Math.round(v).toLocaleString("en-IN"); }
         var uid = 0; function nid() { return "L" + Date.now().toString(36) + (uid++); }
 
-        function seed(name, company, contact, product, location, qty, stage, value, owner, fu, notes) {
-          return { id: nid(), name: name, company: company, contact: contact, phone: "+91 98XXX XXXXX", email: "demo@example.com", product: product, location: location, qty: qty, stage: stage, value: value, assignee: owner, followUp: fu, created: addDays(-20), notes: notes };
-        }
-        var leads = [
-          seed("Demo — 500 kW rooftop, Bhiwandi warehouse", "Demo Logistics Parks", "Sample contact", PRODUCTS[1], "Bhiwandi, Thane", "500 kW", "Site Survey", 18.5, "Ramdas Sonawane", addDays(-2), [{ d: addDays(-12), t: "Enquiry via website; RCC roof, 4 m parapet." }, { d: addDays(-5), t: "Survey slot agreed; shadow analysis pending." }]),
-          seed("Demo — Carport 120 kW, Pune IT park", "Demo Tech Realty", "Sample contact", PRODUCTS[4], "Hinjewadi, Pune", "120 kW, dual span", "Quotation Sent", 14.2, "Arvind Bhavsar", addDays(0), [{ d: addDays(-8), t: "GA drawing shared; 180 km/h wind zone." }]),
-          seed("Demo — Cable trays, refinery expansion, Gujarat", "Demo Refining EPC", "Sample contact", PRODUCTS[5], "Jamnagar, Gujarat", "6,500 m ladder tray", "Negotiation", 62, "Arvind Bhavsar", addDays(3), [{ d: addDays(-15), t: "Tender documents received from EPC." }, { d: addDays(-3), t: "Price discussion; client asking 3% revision." }]),
-          seed("Demo — 5 MW ground mount, Solapur", "Demo Solar Developer", "Sample contact", PRODUCTS[0], "Solapur, Maharashtra", "5 MW, dual pole", "New", 210, "Rubina", addDays(1), [{ d: addDays(-1), t: "Lead from referral; awaiting soil report." }]),
-          seed("Demo — Walkway gratings, port terminal, Navi Mumbai", "Demo Port Services", "Sample contact", PRODUCTS[7], "Navi Mumbai", "1,200 m² gratings", "Contacted", 9.8, "Rubina", addDays(-5), [{ d: addDays(-9), t: "Called; sent catalogue and load tables." }]),
-          seed("Demo — GBARZ rebars, coastal RCC jetty, Ratnagiri", "Demo Marine Infra", "Sample contact", PRODUCTS[9], "Ratnagiri", "180 t", "Won", 36.5, "Arvind Bhavsar", "", [{ d: addDays(-30), t: "Trial order approved by consultant." }, { d: addDays(-6), t: "PO received. Dispatch planned in two lots." }])
-        ];
-
-        var view = { q: "", prod: "", stage: "", sort: "followUp", dir: 1 };
-
-        function fillSelect(sel, list, keep) { if (!keep) sel.innerHTML = ""; list.forEach(function (v) { sel.append(h("option", { value: v, text: v })); }); }
+        /* quote form → staff CRM inbox + WhatsApp */
+        function fillSelect(sel, list) { list.forEach(function (v) { sel.append(h("option", { value: v, text: v })); }); }
         $$("[data-products]").forEach(function (s) { fillSelect(s, PRODUCTS); });
-        fillSelect($("#f-prod"), PRODUCTS, true); fillSelect($("#f-stage"), STAGES, true);
-
-        function stCls(s) { return "x-st" + (s === "Won" ? " x-st--won" : s === "Lost" ? " x-st--lost" : ""); }
-        function get(id) { return leads.filter(function (l) { return l.id === id; })[0]; }
-
-        function setStage(id, st) { var l = get(id); if (!l || l.stage === st) return; l.stage = st; l.notes.push({ d: TODAY, t: "Moved to " + st + "." }); render(); toast(l.name.replace(/^Demo — /, "") + " → " + st); }
-
-        function renderKPI() {
-          var open = leads.filter(function (l) { return l.stage !== "Won" && l.stage !== "Lost"; }), won = leads.filter(function (l) { return l.stage === "Won"; });
-          $("#k-total").textContent = leads.length;
-          $("#k-pipe").textContent = L(open.reduce(function (a, l) { return a + (+l.value || 0); }, 0));
-          $("#k-won").textContent = L(won.reduce(function (a, l) { return a + (+l.value || 0); }, 0));
-          $("#k-conv").textContent = (leads.length ? Math.round((won.length / leads.length) * 100) : 0) + "%";
-        }
-
-        function renderBoard() {
-          var b = $("#board"); b.innerHTML = "";
-          STAGES.forEach(function (st, si) {
-            var items = leads.filter(function (l) { return l.stage === st; });
-            var sum = items.reduce(function (a, l) { return a + (+l.value || 0); }, 0);
-            var body = h("div", { class: "x-col__b" });
-            var col = h("div", { class: "x-col", "data-stage": st, role: "group", "aria-label": st + " stage" }, h("div", { class: "x-col__h" }, h("span", { text: st + " · " + items.length }), h("span", { text: L(sum) })), body);
-            col.addEventListener("dragover", function (e) { e.preventDefault(); col.classList.add("is-over"); });
-            col.addEventListener("dragleave", function () { col.classList.remove("is-over"); });
-            col.addEventListener("drop", function (e) { e.preventDefault(); col.classList.remove("is-over"); setStage(e.dataTransfer.getData("text/plain"), st); });
-            if (!items.length) body.append(h("p", { class: "x-empty", text: "Drop a lead here" }));
-            items.forEach(function (l) {
-              var c = h("div", { class: "x-kc", draggable: "true" },
-                h("button", { class: "x-kc__t", type: "button", text: l.name, onclick: function () { openDrawer(l.id); } }),
-                h("div", { class: "x-kc__m" }, h("span", { text: l.assignee }), h("b", { text: L(l.value) })),
-                h("div", { class: "x-kc__m" }, h("span", { text: l.followUp ? "Follow-up " + fmtDate(l.followUp) : "No follow-up" })),
-                h("div", { class: "x-kc__mv" },
-                  h("button", { class: "x-mv", type: "button", "aria-label": "Move back to " + (STAGES[si - 1] || ""), disabled: si === 0, text: "‹ Back", onclick: function () { setStage(l.id, STAGES[si - 1]); } }),
-                  h("button", { class: "x-mv", type: "button", "aria-label": "Move forward to " + (STAGES[si + 1] || ""), disabled: si === STAGES.length - 1, text: "Next ›", onclick: function () { setStage(l.id, STAGES[si + 1]); } })));
-              c.addEventListener("dragstart", function (e) { e.dataTransfer.setData("text/plain", l.id); e.dataTransfer.effectAllowed = "move"; c.classList.add("is-drag"); });
-              c.addEventListener("dragend", function () { c.classList.remove("is-drag"); });
-              body.append(c);
-            });
-            b.append(col);
-          });
-        }
-
-        function renderTable() {
-          var q = view.q.toLowerCase();
-          var rows = leads.filter(function (l) {
-            return (!view.prod || l.product === view.prod) && (!view.stage || l.stage === view.stage) &&
-              (!q || [l.name, l.company, l.location, l.contact, l.assignee].join(" ").toLowerCase().indexOf(q) > -1);
-          });
-          rows.sort(function (a, b) {
-            var k = view.sort, x = a[k], y = b[k];
-            if (k === "value") { x = +x || 0; y = +y || 0; }
-            else if (k === "stage") { x = STAGES.indexOf(x); y = STAGES.indexOf(y); }
-            else if (k === "followUp") { x = x || "9999"; y = y || "9999"; }
-            else { x = String(x).toLowerCase(); y = String(y).toLowerCase(); }
-            return (x > y ? 1 : x < y ? -1 : 0) * view.dir;
-          });
-          var tb = $("#tbody"); tb.innerHTML = "";
-          if (!rows.length) tb.append(h("tr", null, h("td", { colspan: "6", class: "x-muted", text: "No leads match these filters." })));
-          rows.forEach(function (l) {
-            var over = l.followUp && l.followUp < TODAY && l.stage !== "Won" && l.stage !== "Lost";
-            var tr = h("tr", { tabindex: "0", "aria-label": "Open " + l.name },
-              h("td", null, l.name, h("small", { text: l.company + " · " + l.location })),
-              h("td", { text: l.product }),
-              h("td", null, h("span", { class: stCls(l.stage), text: l.stage })),
-              h("td", { class: "num", text: L(l.value) }),
-              h("td", { text: l.assignee }),
-              h("td", { class: "num", style: over ? "color:#ff8a73" : null, text: fmtDate(l.followUp) + (over ? " · overdue" : "") }));
-            tr.addEventListener("click", function () { openDrawer(l.id); });
-            tr.addEventListener("keydown", function (e) { if (e.key === "Enter") openDrawer(l.id); });
-            tb.append(tr);
-          });
-          $("#t-count").textContent = rows.length + " of " + leads.length;
-          $$(".x-tbl th").forEach(function (th) { if (th.dataset.k === view.sort) th.setAttribute("aria-sort", view.dir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort"); th.querySelector("button").textContent = th.querySelector("button").textContent.replace(/ [↑↓]$/, "") + (th.dataset.k === view.sort ? (view.dir > 0 ? " ↑" : " ↓") : ""); });
-        }
-
-        function renderDue() {
-          var lim = addDays(7), ul = $("#due"); ul.innerHTML = "";
-          var due = leads.filter(function (l) { return l.followUp && l.followUp <= lim && l.stage !== "Won" && l.stage !== "Lost"; }).sort(function (a, b) { return a.followUp < b.followUp ? -1 : 1; });
-          if (!due.length) ul.append(h("li", { class: "x-empty", text: "Nothing due this week." }));
-          due.forEach(function (l) {
-            var over = l.followUp < TODAY, today = l.followUp === TODAY;
-            ul.append(h("li", { class: over ? "is-over" : null }, h("button", { type: "button", onclick: function () { openDrawer(l.id); } },
-              h("span", { text: l.name.replace(/^Demo — /, "Demo · ") }), h("span", { class: "x-when", text: over ? "Overdue · " + fmtDate(l.followUp) : today ? "Today" : fmtDate(l.followUp) }),
-              h("small", { text: l.assignee + " · " + l.stage }))));
-          });
-        }
-
-        function renderCalcLeads() {
-          var s = $("#cq-lead"), cur = s.value; s.innerHTML = "";
-          leads.forEach(function (l) { s.append(h("option", { value: l.id, text: l.name })); });
-          if (cur && get(cur)) s.value = cur;
-        }
-        function calc() {
-          var w = +$("#cq-w").value || 0, sub = w * ((+$("#cq-r").value || 0) + (+$("#cq-g").value || 0)), gst = sub * 0.18;
-          $("#cq-sub").textContent = inr(sub); $("#cq-gst").textContent = inr(gst); $("#cq-tot").textContent = inr(sub + gst) + " · " + L((sub + gst) / 1e5);
-          return (sub + gst) / 1e5;
-        }
-        ["#cq-w", "#cq-r", "#cq-g"].forEach(function (s) { $(s).addEventListener("input", calc); });
-        $("#cq-write").addEventListener("click", function () {
-          var l = get($("#cq-lead").value); if (!l) return; var v = Math.round(calc() * 10) / 10;
-          l.value = v; l.notes.push({ d: TODAY, t: "Quick quote: " + $("#cq-w").value + " kg × (₹" + $("#cq-r").value + " + ₹" + $("#cq-g").value + ")/kg + GST = " + L(v) + "." });
-          render(); toast("Value " + L(v) + " written to lead");
-        });
-
-        function render() { renderKPI(); renderBoard(); renderTable(); renderDue(); renderCalcLeads(); if (openId) openDrawer(openId, true); }
-
-        /* drawer */
-        var openId = null, lastFocus = null;
-        function field(label, input) { var id = "d-" + Math.random().toString(36).slice(2, 8); input.id = id; return h("div", { class: "x-field" }, h("label", { for: id, text: label }), input); }
-        function sel(list, val, onch) { var s = h("select", { class: "x-in x-in--box" }); list.forEach(function (v) { s.append(h("option", { value: v, text: v })); }); s.value = val; s.addEventListener("change", function () { onch(s.value); }); return s; }
-        function openDrawer(id, keep) {
-          var l = get(id), d = $("#drawer"); if (!l) return;
-          if (!keep) lastFocus = document.activeElement;
-          openId = id; d.innerHTML = "";
-          var nameIn = h("input", { class: "x-in x-in--box", value: l.name }); nameIn.addEventListener("change", function () { l.name = nameIn.value.trim() || l.name; render(); });
-          var valIn = h("input", { class: "x-in x-in--box", type: "number", min: "0", step: "0.1", value: l.value }); valIn.addEventListener("change", function () { l.value = +valIn.value || 0; render(); });
-          var fuIn = h("input", { class: "x-in x-in--box", type: "date", value: l.followUp }); fuIn.addEventListener("change", function () { l.followUp = fuIn.value; render(); });
-          var note = h("textarea", { class: "x-in x-in--box", "aria-label": "New note", placeholder: "Add a call note, site visit or next step" });
-          var list = h("ol", { class: "x-notes" });
-          l.notes.slice().reverse().forEach(function (n) { list.append(h("li", null, h("small", { text: fmtDate(n.d) }), n.t)); });
-          if (!l.notes.length) list.append(h("li", { text: "No notes yet." }));
-          d.append(
-            h("div", { class: "x-drawer__h" }, h("h3", { id: "d-title", text: l.name }), h("button", { class: "x-x", type: "button", "aria-label": "Close", text: "×", onclick: closeDrawer })),
-            h("div", { class: "x-dinfo" }, h("span", { text: l.company + " · " + l.contact }), h("span", { text: [l.phone, l.email].filter(Boolean).join(" · ") }), h("span", { text: l.product + " · " + (l.qty || "—") + " · " + (l.location || "—") })),
-            field("Lead name", nameIn),
-            h("div", { class: "x-dgrid" },
-              field("Stage", sel(STAGES, l.stage, function (v) { setStage(l.id, v); })),
-              field("Value, ₹ lakh", valIn),
-              field("Follow-up date", fuIn),
-              field("Assigned to", sel(OWNERS, l.assignee, function (v) { l.assignee = v; l.notes.push({ d: TODAY, t: "Assigned to " + v + "." }); render(); }))),
-            h("p", { class: "x-lab", text: "Notes" }), list, note,
-            h("button", { class: "x-btn x-btn--sm", type: "button", style: "justify-self:start", text: "Add note", onclick: function () { var t = note.value.trim(); if (!t) return; l.notes.push({ d: TODAY, t: t }); render(); } }));
-          d.classList.add("is-on"); d.setAttribute("aria-hidden", "false"); $("#scrim").classList.add("is-on");
-          if (!keep) setTimeout(function () { d.querySelector(".x-x").focus(); }, 50);
-        }
-        function closeDrawer() { openId = null; var d = $("#drawer"); d.classList.remove("is-on"); d.setAttribute("aria-hidden", "true"); $("#scrim").classList.remove("is-on"); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
-        $("#scrim").addEventListener("click", closeDrawer);
-        addEventListener("keydown", function (e) { if (e.key === "Escape" && openId) closeDrawer(); });
-
-        /* filters + sort */
-        $("#f-q").addEventListener("input", function (e) { view.q = e.target.value; renderTable(); });
-        $("#f-prod").addEventListener("change", function (e) { view.prod = e.target.value; renderTable(); });
-        $("#f-stage").addEventListener("change", function (e) { view.stage = e.target.value; renderTable(); });
-        $$(".x-tbl th").forEach(function (th) { th.querySelector("button").addEventListener("click", function () { var k = th.dataset.k; view.dir = view.sort === k ? -view.dir : 1; view.sort = k; renderTable(); }); });
-
-        $("#c-new").addEventListener("click", function () {
-          var l = { id: nid(), name: "New lead", company: "—", contact: "—", phone: "", email: "", product: PRODUCTS[0], location: "", qty: "", stage: "New", value: 0, assignee: OWNERS[0], followUp: addDays(1), created: TODAY, notes: [{ d: TODAY, t: "Lead created in Pentax Command." }] };
-          leads.unshift(l); render(); openDrawer(l.id);
-        });
-
-        /* CSV */
-        var COLS = ["id", "name", "company", "contact", "phone", "email", "product", "location", "qty", "stage", "value", "assignee", "followUp", "created", "notes"];
-        function esc(v) { v = String(v == null ? "" : v); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
-        $("#c-exp").addEventListener("click", function () {
-          var lines = [COLS.join(",")].concat(leads.map(function (l) { return COLS.map(function (c) { return esc(c === "notes" ? l.notes.map(function (n) { return n.d + " — " + n.t; }).join(" || ") : l[c]); }).join(","); }));
-          var blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
-          var a = h("a", { href: URL.createObjectURL(blob), download: "pentax-command-leads-" + TODAY + ".csv" });
-          document.body.append(a); a.click(); a.remove(); toast("Exported " + leads.length + " leads to CSV");
-        });
-        function parseCSV(s) {
-          var rows = [], row = [], f = "", q = false;
-          for (var i = 0; i < s.length; i++) { var c = s[i];
-            if (q) { if (c === '"') { if (s[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
-            else if (c === '"') q = true; else if (c === ",") { row.push(f); f = ""; }
-            else if (c === "\n" || c === "\r") { if (c === "\r" && s[i + 1] === "\n") i++; row.push(f); rows.push(row); row = []; f = ""; }
-            else f += c; }
-          if (f || row.length) { row.push(f); rows.push(row); }
-          return rows.filter(function (r) { return r.some(function (x) { return x !== ""; }); });
-        }
-        $("#c-imp").addEventListener("click", function () { toast("Choose a CSV file exported from Pentax Command"); $("#c-file").click(); });
-        $("#c-file").addEventListener("change", function (e) {
-          var file = e.target.files[0]; if (!file) return; var rd = new FileReader();
-          rd.onload = function () {
-            var rows = parseCSV(String(rd.result).replace(/^\ufeff/, "")); if (rows.length < 2) { toast("That CSV has no leads"); return; }
-            var head = rows[0].map(function (x) { return x.trim(); }), n = 0;
-            rows.slice(1).forEach(function (r) {
-              var o = {}; head.forEach(function (k, i) { o[k] = r[i] == null ? "" : r[i]; });
-              var l = { id: o.id || nid(), name: o.name || "Imported lead", company: o.company || "—", contact: o.contact || "—", phone: o.phone || "", email: o.email || "", product: o.product || PRODUCTS[0], location: o.location || "", qty: o.qty || "", stage: STAGES.indexOf(o.stage) > -1 ? o.stage : "New", value: +o.value || 0, assignee: o.assignee || OWNERS[0], followUp: /^\d{4}-\d{2}-\d{2}$/.test(o.followUp) ? o.followUp : "", created: o.created || TODAY,
-                notes: (o.notes || "").split(" || ").filter(Boolean).map(function (s) { var p = s.split(" — "); return p.length > 1 ? { d: p.shift(), t: p.join(" — ") } : { d: TODAY, t: s }; }) };
-              var ex = leads.findIndex(function (x) { return x.id === l.id; }); if (ex > -1) leads[ex] = l; else leads.push(l); n++;
-            });
-            e.target.value = ""; render(); toast("Imported " + n + " leads");
-          };
-          rd.readAsText(file);
-        });
-
-        /* quote form → lead */
         $("#q-send").addEventListener("click", function () {
           var v = function (id) { return $("#" + id).value.trim(); }, err = $("#q-err");
           if (!v("q-name")) { err.textContent = "Please add your name."; $("#q-name").focus(); return; }
           if (!v("q-phone") && !v("q-email")) { err.textContent = "Please add a phone number or email."; $("#q-phone").focus(); return; }
           err.textContent = "";
           var company = v("q-company"), product = $("#q-product").value, qty = v("q-qty"), loc = v("q-loc");
-          var l = { id: nid(), name: (qty ? qty + " " : "") + product.replace(/^Solar — /, "Solar ") + (company ? ", " + company : loc ? ", " + loc : ""), company: company || "—", contact: v("q-name"), phone: v("q-phone"), email: v("q-email"), product: product, location: loc, qty: qty, stage: "New", value: 0, assignee: OWNERS[0], followUp: addDays(1), created: TODAY, notes: [{ d: TODAY, t: "Quote request from website." + (v("q-msg") ? " Message: " + v("q-msg") : "") }] };
-          leads.unshift(l); render();
+          var l = { id: nid(), contact: v("q-name"), company: company, phone: v("q-phone"), email: v("q-email"), product: product, location: loc, qty: qty, msg: v("q-msg"), created: TODAY, source: "Website" };
+          try { var box = JSON.parse(localStorage.getItem("pentaxInbox") || "[]"); box.push(l); localStorage.setItem("pentaxInbox", JSON.stringify(box)); } catch (e) {}
+          var wa = ["New enquiry from pentaxferro website", "Name: " + l.contact, "Company: " + company, "Phone: " + l.phone, "Email: " + l.email, "Product: " + product, "Location: " + loc, "Capacity / qty: " + qty, l.msg ? "Message: " + l.msg : ""].filter(Boolean).join("\n");
+          window.open("https://wa.me/918424022515?text=" + encodeURIComponent(wa), "_blank", "noopener");
           ["q-name", "q-company", "q-phone", "q-email", "q-loc", "q-qty", "q-msg"].forEach(function (id) { $("#" + id).value = ""; });
-          var wa = "New enquiry from website%0AName: " + encodeURIComponent(l.contact) + "%0ACompany: " + encodeURIComponent(company) + "%0APhone: " + encodeURIComponent(l.phone) + "%0AEmail: " + encodeURIComponent(l.email) + "%0AProduct: " + encodeURIComponent(product) + "%0ALocation: " + encodeURIComponent(loc) + "%0ACapacity: " + encodeURIComponent(qty);
-          if (!document.body.classList.contains("is-crm")) window.open("https://wa.me/918424022515?text=" + wa, "_blank", "noopener");
           toast("Thank you — request received. Our team will reply shortly.");
         });
 

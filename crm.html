@@ -1,1052 +1,233 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Pentax Command — Staff CRM | Pentax Ferro Incorporate — Hot-dip galvanized steel, Mumbai</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap"
-    />
-    <link rel="icon" type="image/png" href="pentax-logo.png" />
-    <link rel="stylesheet" href="hark.css" />
-    <link rel="stylesheet" href="hark-hero.css" />
-    <style>
-      :root {
-        --x-bg: #0c0d0f; --x-bg2: #131417; --x-bg3: #1a1c20;
-        --x-text: #eceef0; --x-mute: #959ba2; --x-zinc: #b9bec4;
-        --x-line: rgb(236 238 240 / 0.1); --x-line2: rgb(236 238 240 / 0.2);
-        --x-amber: #f2a33a; --x-amber-ink: #1a1206;
-        --x-mono: "Geist Mono", ui-monospace, monospace;
-        --x-max: 1240px;
-        color-scheme: dark;
-      }
-      body { background: var(--x-bg); color: var(--x-text); }
-      .page { max-width: var(--x-max); padding-block: 0 0; gap: 0; }
-      .main { gap: 0; }
-      ::selection { background: var(--x-amber); color: var(--x-amber-ink); }
-      :focus-visible { outline-color: var(--x-amber); }
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>Pentax Command · Staff CRM</title>
+<link rel="icon" type="image/png" href="pentax-logo.png" />
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--ink:#14171c;--mute:#646b76;--line:#e3e6ea;--blue:#1d4f9c;--red:#d2232a;--amber:#e8901c;--green:#1f8a4c;--r:14px;--sh:0 1px 2px rgb(20 23 28/.06),0 6px 20px rgb(20 23 28/.05)}
+*{box-sizing:border-box}html,body{margin:0}body{font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100vh}
+.side{background:#0f1b2d;color:#cfd6e0;padding:20px 14px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh}
+.brand{display:flex;gap:10px;align-items:center;padding:4px 8px 22px}.brand img{width:30px}.brand b{display:block;color:#fff;letter-spacing:.06em}.brand small{color:#8a96a8;font-size:11px;letter-spacing:.08em}
+.nav{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:10px;border:0;background:none;text-align:left;cursor:pointer;color:#cfd6e0;min-height:44px}
+.nav:hover{background:#18273e}.nav.on{background:#1d4f9c;color:#fff}.nav .ct{margin-left:auto;background:var(--red);color:#fff;border-radius:99px;font-size:12px;padding:1px 8px}
+.side .foot{margin-top:auto;font-size:12px;color:#7d8899;padding:8px}
+.main{padding:24px 28px 60px;min-width:0}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}.top h1{font-size:24px;margin:0;flex:1}
+.btn{min-height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}.btn.ghost{background:none}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:18px}
+.kpi small{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.06em}.kpi b{display:block;font-size:28px;margin-top:6px}.kpi span{font-size:13px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+h2{font-size:16px;margin:0 0 12px}
+.funnel .row{display:grid;grid-template-columns:120px 1fr 70px;align-items:center;gap:10px;margin:8px 0;font-size:14px}
+.bar{height:10px;border-radius:99px;background:#eef1f5;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:99px}
+.list .it{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}.list .it:first-child{border:0}
+.it .t{flex:1;min-width:0}.it .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.it .t small{color:var(--mute)}
+.tag{font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f5;white-space:nowrap}.tag.late{background:#fde8e8;color:var(--red)}.tag.today{background:#fff3df;color:#9a5a00}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:250px;gap:12px;overflow-x:auto;padding-bottom:12px}
+.col{background:#e9ecf0;border-radius:var(--r);padding:10px;min-height:300px}.col.over{outline:2px dashed var(--blue)}
+.col h3{font-size:13px;margin:4px 4px 10px;display:flex;justify-content:space-between;text-transform:uppercase;letter-spacing:.05em;color:#3b4350}
+.lc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:grab;box-shadow:var(--sh)}.lc b{display:block;font-size:14px}.lc small{color:var(--mute);display:block}.lc .v{font-weight:700;color:var(--blue);margin-top:4px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.tools input,.tools select{min-height:42px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:#fff}.tools input{flex:1;min-width:180px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line)}th{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;cursor:pointer}tbody tr{cursor:pointer}tbody tr:hover{background:#f7f9fb}
+.tw{overflow-x:auto}
+.scrim{position:fixed;inset:0;background:rgb(15 27 45/.4);opacity:0;pointer-events:none;transition:.2s;z-index:20}.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(480px,100vw);background:#fff;z-index:21;transform:translateX(100%);transition:.25s;overflow-y:auto;padding:22px}.drawer.on{transform:none}
+.f{display:grid;gap:5px;margin-bottom:12px}.f label{font-size:12px;color:var(--mute);font-weight:600}.f input,.f select,.f textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:42px;background:#fff}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.notes p{margin:0;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.notes small{color:var(--mute)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 16px}.acts a{text-decoration:none;display:inline-flex;align-items:center}
+.empty{color:var(--mute);padding:30px;text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:#0f1b2d;color:#fff;padding:12px 18px;border-radius:10px;opacity:0;transition:.25s;z-index:40}.toast.on{opacity:1;transform:translate(-50%,0)}
+#gate{position:fixed;inset:0;z-index:99;background:#0f1b2d;display:grid;place-items:center;color:#fff}#gate form{display:grid;gap:14px;width:min(320px,86vw);text-align:center}#gate img{width:60px;margin:0 auto}
+#gate input{min-height:50px;border-radius:10px;border:1px solid #2b3b55;background:#16243a;color:#fff;font-size:20px;letter-spacing:.4em;text-align:center}#gate button{min-height:50px;border:0;border-radius:10px;background:var(--amber);color:#111;font-weight:700}#gate small{color:#93a0b4}
+.qt{display:none}
+.mtab{display:none}
+@media (max-width:900px){.app{grid-template-columns:1fr}.side{position:fixed;bottom:0;top:auto;left:0;right:0;height:auto;flex-direction:row;padding:6px;z-index:15;justify-content:space-around}.brand,.side .foot{display:none}.nav{flex-direction:column;gap:2px;font-size:11px;padding:6px 8px;position:relative}.nav .ct{position:absolute;top:0;right:0;font-size:10px}.main{padding:16px 14px 90px}.kpis{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.f2{grid-template-columns:1fr}}
+@media print{body *{visibility:hidden}.qt,.qt *{visibility:visible}.qt{display:block;position:absolute;inset:0;padding:30px;font-size:13px}.qt table td,.qt table th{border:1px solid #ccc}}
+</style>
+</head>
+<body>
+<div id="gate"><form id="gateF"><img src="pentax-logo.png" alt="Pentax Ferro"><b style="font-size:20px">Pentax Command</b><small>Staff only. Enter your PIN.</small><input id="pin" type="password" inputmode="numeric" autocomplete="off" aria-label="PIN"><button>Enter</button><small id="gmsg"></small></form></div>
 
-      /* wordmark */
-      .x-mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--x-text); }
-      .x-mark img { flex: none; height: 34px; width: auto; }
-      .x-mark__t { display: grid; line-height: 1; }
-      .x-mark__t b { font-weight: var(--weight-bold); font-size: 22px; letter-spacing: 0.2em; }
-      .x-mark__t span { font-size: var(--size-caption); letter-spacing: 0.17em; color: var(--x-mute); margin-top: 5px; }
+<div class="app">
+  <aside class="side">
+    <div class="brand"><img src="pentax-logo.png" alt=""><div><b>PENTAX</b><small>COMMAND · CRM</small></div></div>
+    <button class="nav on" data-v="dash">▦ <span>Dashboard</span></button>
+    <button class="nav" data-v="inbox">✉ <span>Website inbox</span><em class="ct" id="inCt" hidden></em></button>
+    <button class="nav" data-v="board">☰ <span>Pipeline</span></button>
+    <button class="nav" data-v="leads">≡ <span>All leads</span></button>
+    <div class="foot">Data is saved on this device. Export CSV for backup.<br><br><a href="index.html" style="color:#9fb3d1">← Public website</a></div>
+  </aside>
+  <main class="main">
+    <div class="top"><h1 id="vt">Dashboard</h1><button class="btn" id="exp">Export CSV</button><button class="btn" id="imp">Import</button><input type="file" id="file" accept=".csv" hidden><button class="btn pri" id="add">+ New lead</button></div>
 
-      /* header */
-      .x-hdr { position: fixed; inset: 0 0 auto; z-index: 40; border-bottom: 1px solid transparent; transition: background var(--dur-quick), border-color var(--dur-quick), backdrop-filter var(--dur-quick); }
-      .x-hdr.is-scrolled { background: rgb(12 13 15 / 0.72); backdrop-filter: blur(18px) saturate(1.4); -webkit-backdrop-filter: blur(18px) saturate(1.4); border-color: var(--x-line); }
-      .x-hdr__in { max-width: var(--x-max); margin: 0 auto; padding: 14px var(--gutter); display: flex; align-items: center; gap: 28px; }
-      .x-nav { display: flex; gap: 4px; margin-left: auto; }
-      .x-nav a { font: var(--type-label); color: var(--x-zinc); text-decoration: none; padding: 12px 12px; border-radius: var(--r-pill); }
-      .x-nav a:hover { color: var(--x-text); background: rgb(236 238 240 / 0.06); }
-      @media (max-width: 960px) { .x-nav { display: none; } .x-hdr__in .x-btn { margin-left: auto; } }
-
-      /* buttons */
-      .x-btn { display: inline-flex; align-items: center; gap: 10px; min-height: var(--tap); padding: 0 22px; border-radius: var(--r-pill); font: var(--type-label); text-decoration: none; cursor: pointer; border: 1px solid var(--x-line2); background: transparent; color: var(--x-text); transition: background var(--dur-quick), color var(--dur-quick), border-color var(--dur-quick), transform 400ms var(--ease-out); white-space: nowrap; }
-      .x-btn:hover { border-color: var(--x-zinc); }
-      .x-btn--amber { background: var(--x-amber); border-color: var(--x-amber); color: var(--x-amber-ink); }
-      .x-btn--amber:hover { background: #f6b65c; border-color: #f6b65c; }
-      .x-btn--sm { min-height: 36px; padding: 0 14px; font: var(--type-tag); }
-      .x-btn[disabled] { opacity: 0.4; cursor: default; }
-      .x-arrow { width: 14px; height: 14px; }
-
-      /* hero */
-      .x-hero { position: relative; margin-inline: calc(50% - 50vw); min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; background: var(--x-bg); }
-      .x-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 60% 40%; animation: x-kb 26s ease-in-out infinite alternate; }
-      @keyframes x-kb { from { transform: scale(1.02); } to { transform: scale(1.14) translate(-1.5%, -1%); } }
-      .x-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(12 13 15 / 0.55) 0%, rgb(12 13 15 / 0.05) 35%, rgb(12 13 15 / 0.6) 70%, var(--x-bg) 100%), linear-gradient(90deg, rgb(12 13 15 / 0.65), transparent 65%); }
-      .x-hero__in { position: relative; z-index: 1; width: 100%; max-width: var(--x-max); margin: 0 auto; padding: 140px var(--gutter) 72px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
-      .x-hero__eye { grid-column: 1 / -1; font: var(--type-tag); font-family: var(--x-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--x-zinc); display: flex; gap: 14px; align-items: center; }
-      .x-hero__eye::before { content: ""; width: 36px; height: 1px; background: var(--x-amber); }
-      .x-hero h1 { grid-column: 1 / span 10; font-weight: var(--weight-bold); font-size: clamp(48px, 9vw, 132px); line-height: 0.92; letter-spacing: -0.045em; }
-      .x-w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.06em; margin-bottom: -0.06em; }
-      .x-w > span { display: inline-block; transform: translateY(105%); transition: transform 1100ms var(--ease-out); }
-      .is-in .x-w > span { transform: none; }
-      .x-hero h1 em { font-style: normal; color: var(--x-amber); }
-      .x-hero__sub { grid-column: 1 / span 6; font: var(--type-lede); font-weight: var(--weight-regular); color: var(--x-zinc); max-width: 560px; }
-      .x-hero__cta { grid-column: 1 / span 6; display: flex; flex-wrap: wrap; gap: 12px; }
-      .x-hero__side { grid-column: 9 / -1; align-self: end; border-top: 1px solid var(--x-line2); padding-top: 14px; font: var(--type-small); color: var(--x-mute); display: grid; gap: 4px; }
-      .x-hero__side b { color: var(--x-text); font-weight: var(--weight-medium); }
-      @media (max-width: 800px) { .x-hero h1, .x-hero__sub, .x-hero__cta, .x-hero__side { grid-column: 1 / -1; } }
-
-      /* sections */
-      .x-sec { padding-block: clamp(80px, 11vw, 150px) 0; scroll-margin-top: 70px; }
-      .x-lbl { display: flex; align-items: center; gap: 16px; font: var(--type-tag); font-family: var(--x-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--x-mute); padding-bottom: 18px; border-bottom: 1px solid var(--x-line); margin-bottom: clamp(32px, 5vw, 64px); }
-      .x-lbl b { color: var(--x-amber); font-weight: var(--weight-regular); }
-      .x-lbl span:last-child { margin-left: auto; }
-      .x-title { font-weight: var(--weight-bold); font-size: clamp(36px, 5.6vw, 80px); line-height: 0.98; letter-spacing: -0.04em; max-width: 15ch; }
-      .x-title .x-wd { display: inline-block; white-space: nowrap; }
-      .x-title .x-ch { display: inline-block; opacity: 0; transform: translateY(0.4em); transition: opacity 600ms var(--ease-out), transform 800ms var(--ease-out); transition-delay: calc(var(--i) * 18ms); }
-      .x-title.is-in .x-ch { opacity: 1; transform: none; }
-      .x-lede { font: var(--type-lede); font-weight: var(--weight-regular); color: var(--x-zinc); max-width: 52ch; }
-      .x-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
-      .x-rv { opacity: 0; transform: translateY(28px); transition: opacity 900ms var(--ease-out), transform 900ms var(--ease-out); }
-      .x-rv.is-in { opacity: 1; transform: none; }
-      .x-muted { color: var(--x-mute); }
-      .x-mono { font-family: var(--x-mono); }
-
-      /* stats */
-      .x-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-block: 1px solid var(--x-line); margin-top: 0; }
-      .x-stat { padding: 28px 20px 26px; border-left: 1px solid var(--x-line); display: grid; gap: 10px; align-content: start; }
-      .x-stat:first-child { border-left: 0; padding-left: 0; }
-      .x-stat__fig { font-weight: var(--weight-medium); font-size: clamp(30px, 3.4vw, 46px); line-height: 1; letter-spacing: -0.035em; font-variant-numeric: tabular-nums; white-space: nowrap; }
-      .x-stat__fig small { font-size: 0.42em; letter-spacing: 0; color: var(--x-zinc); margin-left: 4px; }
-      .x-stat__lbl { font: var(--type-small); color: var(--x-mute); }
-      @media (max-width: 1000px) { .x-stats { grid-template-columns: repeat(3, 1fr); } .x-stat:nth-child(4) { border-left: 0; padding-left: 0; } .x-stat:nth-child(n+4) { border-top: 1px solid var(--x-line); } }
-      @media (max-width: 560px) { .x-stats { grid-template-columns: repeat(2, 1fr); } .x-stat { border-left: 0; padding-left: 0; border-top: 1px solid var(--x-line); } .x-stat:nth-child(-n+2) { border-top: 0; } .x-stat:nth-child(even) { border-left: 1px solid var(--x-line); padding-left: 20px; } }
-
-      /* problem */
-      .x-prob { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
-      .x-prob__flow { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0 24px; align-items: stretch; }
-      .x-prob__col h3 { font: var(--type-tag); font-family: var(--x-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--x-mute); padding-bottom: 12px; border-bottom: 1px solid var(--x-line); }
-      .x-prob__col ol { list-style: none; margin: 0; padding: 0; }
-      .x-prob__col li { padding: 18px 0; border-bottom: 1px solid var(--x-line); font: var(--type-heading); font-weight: var(--weight-regular); letter-spacing: -0.01em; }
-      .x-prob__col--out li { color: var(--x-amber); }
-      .x-prob__to { align-self: center; color: var(--x-amber); font-size: 28px; }
-      @media (max-width: 860px) { .x-prob { grid-template-columns: 1fr; } }
-      @media (max-width: 560px) { .x-prob__flow { grid-template-columns: 1fr; } .x-prob__to { transform: rotate(90deg); justify-self: start; margin: 12px 0; } }
-
-      /* solutions */
-      .x-solar { border: 1px solid var(--x-line); border-radius: var(--r-l); background: var(--x-bg2); padding: clamp(24px, 4vw, 48px); display: grid; gap: 32px; }
-      .x-solar__head { display: grid; grid-template-columns: 7fr 5fr; gap: 24px; align-items: end; }
-      .x-solar__head h3 { font-weight: var(--weight-bold); font-size: clamp(28px, 3.6vw, 48px); letter-spacing: -0.035em; line-height: 1; }
-      .x-solar__types { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--x-line); }
-      .x-type { padding: 22px 18px 4px 0; display: grid; gap: 10px; align-content: start; }
-      .x-type + .x-type { border-left: 1px solid var(--x-line); padding-left: 18px; }
-      .x-type__n { font: var(--type-caption); font-family: var(--x-mono); color: var(--x-amber); }
-      .x-type h4 { margin: 0; font: var(--type-body-strong); font-size: 17px; letter-spacing: -0.01em; }
-      .x-type ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 7px; font: var(--type-small); color: var(--x-mute); }
-      .x-type ul li { padding-left: 14px; position: relative; }
-      .x-type ul li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 1px; background: var(--x-zinc); }
-      .x-type__tag { justify-self: start; font: var(--type-tag); border: 1px solid var(--x-line2); border-radius: var(--r-pill); padding: 3px 10px; color: var(--x-zinc); }
-      @media (max-width: 1000px) { .x-solar__types { grid-template-columns: repeat(2, 1fr); } .x-type { border-left: 0 !important; padding-left: 0 !important; border-bottom: 1px solid var(--x-line); padding-bottom: 20px; } .x-type:nth-child(even) { padding-left: 18px !important; border-left: 1px solid var(--x-line) !important; } .x-solar__head { grid-template-columns: 1fr; } }
-      @media (max-width: 560px) { .x-solar__types { grid-template-columns: 1fr; } .x-type:nth-child(even) { padding-left: 0 !important; border-left: 0 !important; } }
-      .x-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
-      .x-card { position: relative; border: 1px solid var(--x-line); border-radius: var(--r-l); background: var(--x-bg2); padding: 28px; min-height: 300px; display: flex; flex-direction: column; overflow: hidden; transition: border-color 400ms, background 400ms; }
-      .x-card:hover, .x-card:focus-within { border-color: var(--x-line2); background: var(--x-bg3); }
-      .x-card__n { font: var(--type-caption); font-family: var(--x-mono); color: var(--x-mute); display: flex; justify-content: space-between; }
-      .x-card h3 { margin-top: auto; font-weight: var(--weight-bold); font-size: clamp(22px, 2.2vw, 28px); letter-spacing: -0.03em; line-height: 1.05; }
-      .x-card__rev { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 600ms var(--ease-out); }
-      .x-card__rev > div { overflow: hidden; }
-      .x-card__rev p { padding-top: 14px; font: var(--type-small); color: var(--x-zinc); }
-      .x-card:hover .x-card__rev, .x-card:focus-within .x-card__rev { grid-template-rows: 1fr; }
-      .x-card::before { content: ""; position: absolute; left: 0; top: 0; height: 2px; width: 0; background: var(--x-amber); transition: width 700ms var(--ease-out); }
-      .x-card:hover::before { width: 100%; }
-      .x-card--feat { background: var(--x-amber); color: var(--x-amber-ink); border-color: var(--x-amber); }
-      .x-card--feat:hover { background: #f4ad4c; }
-      .x-card--feat .x-card__n, .x-card--feat .x-card__rev p { color: rgb(26 18 6 / 0.78); }
-      .x-card--feat::before { background: var(--x-amber-ink); }
-      @media (hover: none), (max-width: 760px) { .x-card__rev { grid-template-rows: 1fr; } .x-card { min-height: 0; } .x-card h3 { margin-top: 48px; } }
-      @media (max-width: 900px) { .x-cards { grid-template-columns: repeat(2, 1fr); } }
-      @media (max-width: 560px) { .x-cards { grid-template-columns: 1fr; } }
-
-      /* process */
-      .x-proc { display: grid; grid-template-columns: repeat(5, minmax(220px, 1fr)); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; position: relative; }
-      .x-proc li { list-style: none; scroll-snap-align: start; padding: 0 24px 0 0; position: relative; }
-      .x-proc { margin: 0; padding-left: 0; }
-      .x-proc__rail { height: 1px; background: var(--x-line2); position: relative; margin: 22px 0 28px; }
-      .x-proc__rail::before { content: ""; position: absolute; left: 0; top: -5px; width: 11px; height: 11px; border-radius: 50%; background: var(--x-bg); border: 1px solid var(--x-zinc); }
-      .x-proc li.is-in .x-proc__rail::after { transform: scaleX(1); }
-      .x-proc__rail::after { content: ""; position: absolute; inset: 0; background: var(--x-amber); transform: scaleX(0); transform-origin: left; transition: transform 1200ms var(--ease-out) 200ms; }
-      .x-proc__k { font: var(--type-caption); font-family: var(--x-mono); color: var(--x-amber); letter-spacing: 0.1em; text-transform: uppercase; }
-      .x-proc__n { font-weight: var(--weight-medium); font-size: 64px; line-height: 1; letter-spacing: -0.05em; color: var(--x-zinc); }
-      .x-proc h3 { font: var(--type-heading); letter-spacing: -0.015em; margin-bottom: 10px; }
-      .x-proc p { font: var(--type-small); color: var(--x-mute); }
-
-      /* plant */
-      .x-plant { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(24px, 5vw, 72px); align-items: end; }
-      .x-plant figure { margin: 0; border-radius: var(--r-l); overflow: hidden; position: relative; aspect-ratio: 4 / 3; }
-      .x-plant figure img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); transition: transform 1600ms var(--ease-out); }
-      .x-plant figure.is-in img { transform: scale(1); }
-      .x-plant figcaption { position: absolute; left: 16px; bottom: 14px; font: var(--type-caption); font-family: var(--x-mono); color: var(--x-text); background: rgb(12 13 15 / 0.6); padding: 6px 10px; border-radius: var(--r-pill); }
-      .x-facts { margin: 32px 0 0; display: grid; }
-      .x-facts > div { display: grid; grid-template-columns: 140px 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid var(--x-line); }
-      .x-facts dt { font: var(--type-caption); font-family: var(--x-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--x-mute); padding-top: 3px; }
-      .x-facts dd { margin: 0; font: var(--type-body); }
-      @media (max-width: 860px) { .x-plant { grid-template-columns: 1fr; } }
-
-      /* marquee */
-      .x-mq { margin-inline: calc(50% - 50vw); overflow: hidden; border-block: 1px solid var(--x-line); padding-block: 26px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
-      .x-mq + .x-mq { border-top: 0; }
-      .x-mq__track { display: flex; width: max-content; animation: x-mq 80s linear infinite; }
-      .x-mq--rev .x-mq__track { animation-direction: reverse; animation-duration: 60s; }
-      .x-mq:hover .x-mq__track { animation-play-state: paused; }
-      .x-mq ul { display: flex; margin: 0; padding: 0; list-style: none; }
-      .x-mq li { font-weight: var(--weight-medium); font-size: clamp(24px, 3vw, 40px); letter-spacing: -0.03em; padding-inline: 28px; white-space: nowrap; color: var(--x-zinc); display: flex; align-items: center; gap: 56px; }
-      .x-mq li::after { content: ""; width: 7px; height: 7px; background: var(--x-amber); transform: rotate(45deg); margin-right: -28px; }
-      .x-mq--rev li { font-size: clamp(18px, 2vw, 26px); color: var(--x-mute); }
-      .x-mq--rev li::after { background: var(--x-line2); }
-      @keyframes x-mq { to { transform: translateX(-50%); } }
-      .x-mq__cap { font: var(--type-caption); font-family: var(--x-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--x-mute); margin: 28px 0 12px; }
-
-      /* leadership */
-      .x-team { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--x-line); }
-      .x-person { padding: 28px 24px 8px 0; display: grid; gap: 14px; align-content: start; }
-      .x-person + .x-person { border-left: 1px solid var(--x-line); padding-left: 24px; }
-      .x-mono-c { width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--x-line2); display: grid; place-items: center; font-weight: var(--weight-medium); font-size: 22px; letter-spacing: 0.04em; color: var(--x-zinc); background: radial-gradient(circle at 30% 25%, rgb(236 238 240 / 0.12), transparent 60%), var(--x-bg2); }
-      .x-person--lead .x-mono-c { border-color: var(--x-amber); color: var(--x-amber); }
-      .x-person h3 { font: var(--type-heading); letter-spacing: -0.015em; }
-      .x-person__role { font: var(--type-caption); font-family: var(--x-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--x-amber); }
-      .x-person ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font: var(--type-small); color: var(--x-mute); }
-      .x-person ul li { padding-top: 8px; border-top: 1px solid var(--x-line); }
-      @media (max-width: 1000px) { .x-team { grid-template-columns: repeat(2, 1fr); } .x-person:nth-child(3) { border-left: 0; padding-left: 0; } .x-person { padding-bottom: 28px; } }
-      @media (max-width: 560px) { .x-team { grid-template-columns: 1fr; } .x-person + .x-person { border-left: 0; padding-left: 0; border-top: 1px solid var(--x-line); } }
-
-      /* quality */
-      .x-certs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-      .x-cert { border: 1px solid var(--x-line); border-radius: var(--r-m); padding: 22px; display: grid; gap: 28px; }
-      .x-cert b { font-weight: var(--weight-medium); font-size: 26px; letter-spacing: -0.03em; }
-      .x-cert span { font: var(--type-small); color: var(--x-mute); }
-      @media (max-width: 860px) { .x-certs { grid-template-columns: repeat(2, 1fr); } }
-      .x-vision { margin: clamp(56px, 8vw, 110px) 0 0; display: grid; grid-template-columns: 3fr 9fr; gap: 24px; border-top: 1px solid var(--x-line); padding-top: 28px; }
-      .x-vision blockquote { margin: 0; font-weight: var(--weight-medium); font-size: clamp(26px, 3.4vw, 46px); line-height: 1.08; letter-spacing: -0.03em; }
-      .x-vision blockquote::before { content: "“"; color: var(--x-amber); }
-      .x-vision blockquote::after { content: "”"; color: var(--x-amber); }
-      @media (max-width: 760px) { .x-vision { grid-template-columns: 1fr; } }
-
-      /* form */
-      .x-quote { display: grid; grid-template-columns: 4fr 8fr; gap: clamp(32px, 6vw, 96px); }
-      .x-form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; }
-      .x-field { display: grid; gap: 8px; }
-      .x-field--full { grid-column: 1 / -1; }
-      .x-field label, .x-lab { font: var(--type-caption); font-family: var(--x-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--x-mute); }
-      .x-in { width: 100%; box-sizing: border-box; min-height: var(--tap); font: var(--type-body); color: var(--x-text); background: transparent; border: 0; border-bottom: 1px solid var(--x-line2); padding: 8px 0; border-radius: 0; transition: border-color var(--dur-quick); }
-      .x-in:focus { outline: none; border-color: var(--x-amber); }
-      select.x-in { appearance: none; background: linear-gradient(45deg, transparent 50%, var(--x-zinc) 50%) calc(100% - 6px) 55% / 6px 6px no-repeat, linear-gradient(-45deg, transparent 50%, var(--x-zinc) 50%) 100% 55% / 6px 6px no-repeat; padding-right: 20px; }
-      select.x-in option { background: var(--x-bg2); color: var(--x-text); }
-      textarea.x-in { min-height: 96px; resize: vertical; }
-      .x-in--box { border: 1px solid var(--x-line2); border-radius: var(--r-s); padding: 8px 12px; background: var(--x-bg); }
-      .x-form__foot { grid-column: 1 / -1; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
-      .x-err { color: var(--fill-system-red); font: var(--type-small); }
-      @media (max-width: 860px) { .x-quote { grid-template-columns: 1fr; } }
-      @media (max-width: 560px) { .x-form { grid-template-columns: 1fr; } }
-
-      /* contact + footer */
-      .x-contact { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--x-line); }
-      .x-contact > div { padding: 24px 24px 24px 0; display: grid; gap: 10px; align-content: start; }
-      .x-contact > div + div { border-left: 1px solid var(--x-line); padding-left: 24px; }
-      .x-contact address { font-style: normal; font: var(--type-body); color: var(--x-zinc); }
-      .x-contact a.x-big { font-weight: var(--weight-medium); font-size: clamp(20px, 2vw, 26px); letter-spacing: -0.02em; text-decoration: none; display: inline-block; padding: 4px 0; }
-      .x-contact a.x-big:hover { color: var(--x-amber); }
-      @media (max-width: 860px) { .x-contact { grid-template-columns: 1fr; } .x-contact > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--x-line); } }
-      .x-foot { margin-top: clamp(80px, 10vw, 140px); border-top: 1px solid var(--x-line); padding: 40px 0 48px; display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; }
-      .x-foot p { font: var(--type-caption); color: var(--x-mute); }
-      .x-foot__links { display: flex; flex-wrap: wrap; gap: 4px 18px; font: var(--type-small); }
-      .x-foot__links a { color: var(--x-zinc); text-decoration: none; padding: 10px 0; }
-      .x-foot__links a:hover { color: var(--x-amber); }
-      .x-wa { position: fixed; right: 20px; bottom: 20px; z-index: 45; width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #08240f; display: grid; place-items: center; box-shadow: 0 8px 30px rgb(0 0 0 / 0.4); transition: transform 300ms var(--ease-out); }
-      .x-wa:hover { transform: scale(1.06); }
-
-      /* toast, cursor */
-      .x-toast { position: fixed; left: 50%; bottom: 28px; z-index: 70; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: var(--x-text); color: var(--x-bg); font: var(--type-label); padding: 14px 20px; border-radius: var(--r-pill); display: flex; gap: 10px; align-items: center; transition: opacity 300ms, transform 500ms var(--ease-out); max-width: calc(100vw - 120px); }
-      .x-toast::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--x-amber); flex: none; }
-      .x-toast.is-on { opacity: 1; transform: translate(-50%, 0); }
-      .x-cursor { position: fixed; left: 0; top: 0; z-index: 80; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--x-amber); pointer-events: none; opacity: 0; transition: width 250ms var(--ease-out), height 250ms var(--ease-out), margin 250ms var(--ease-out), opacity 200ms, background 250ms; }
-      .x-cursor.is-on { opacity: 1; }
-      .x-cursor.is-big { width: 36px; height: 36px; margin: -18px 0 0 -18px; background: rgb(242 163 58 / 0.25); }
-
-      /* CRM */
-      .x-crm { border: 1px solid var(--x-line); border-radius: var(--r-xl); background: var(--x-bg2); padding: clamp(16px, 3vw, 32px); display: grid; gap: 20px; }
-      .x-crm__bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-      .x-crm__bar h3 { font-weight: var(--weight-bold); font-size: 22px; letter-spacing: -0.02em; display: flex; gap: 10px; align-items: center; }
-      .x-crm__bar h3::before { content: ""; width: 10px; height: 10px; background: var(--x-amber); transform: rotate(45deg); }
-      .x-tag { font: var(--type-tag); border: 1px solid var(--x-line2); color: var(--x-zinc); padding: 3px 10px; border-radius: var(--r-pill); }
-      .x-crm__acts { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
-      .x-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-      .x-kpi { background: var(--x-bg); border: 1px solid var(--x-line); border-radius: var(--r-m); padding: 16px 18px; display: grid; gap: 8px; }
-      .x-kpi b { font-weight: var(--weight-medium); font-size: clamp(24px, 2.6vw, 34px); letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
-      .x-kpi:nth-child(3) b { color: var(--x-amber); }
-      @media (max-width: 760px) { .x-kpis { grid-template-columns: repeat(2, 1fr); } }
-      .x-board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, 1fr); gap: 10px; overflow-x: auto; padding-bottom: 6px; }
-      .x-col { background: var(--x-bg); border: 1px solid var(--x-line); border-radius: var(--r-m); padding: 10px; display: grid; grid-template-rows: auto 1fr; gap: 10px; min-height: 260px; transition: border-color var(--dur-quick), background var(--dur-quick); }
-      .x-col.is-over { border-color: var(--x-amber); background: rgb(242 163 58 / 0.06); }
-      .x-col__h { display: flex; justify-content: space-between; gap: 8px; font: var(--type-tag); padding: 4px 4px 8px; border-bottom: 1px solid var(--x-line); }
-      .x-col__h span:last-child { color: var(--x-mute); font-family: var(--x-mono); }
-      .x-col__b { display: grid; gap: 8px; align-content: start; }
-      .x-kc { background: var(--x-bg3); border: 1px solid var(--x-line); border-radius: var(--r-s); padding: 12px; display: grid; gap: 6px; cursor: grab; transition: border-color var(--dur-quick), opacity var(--dur-quick); }
-      .x-kc:hover { border-color: var(--x-line2); }
-      .x-kc.is-drag { opacity: 0.4; }
-      .x-kc__t { font: var(--type-label); text-align: left; background: none; border: 0; color: var(--x-text); padding: 0; cursor: pointer; }
-      .x-kc__t:hover { color: var(--x-amber); }
-      .x-kc__m { font: var(--type-caption); color: var(--x-mute); display: flex; justify-content: space-between; gap: 8px; }
-      .x-kc__m b { color: var(--x-text); font-weight: var(--weight-medium); font-family: var(--x-mono); }
-      .x-kc__mv { display: flex; gap: 6px; }
-      .x-mv { flex: 1; min-height: 32px; border: 1px solid var(--x-line); border-radius: 8px; background: transparent; color: var(--x-zinc); cursor: pointer; font: var(--type-caption); }
-      .x-mv:hover:not([disabled]) { border-color: var(--x-zinc); color: var(--x-text); }
-      .x-mv[disabled] { opacity: 0.3; cursor: default; }
-      .x-crm__split { display: grid; grid-template-columns: 8fr 4fr; gap: 20px; align-items: start; }
-      @media (max-width: 1000px) { .x-crm__split { grid-template-columns: 1fr; } }
-      .x-panel { background: var(--x-bg); border: 1px solid var(--x-line); border-radius: var(--r-m); padding: 16px; display: grid; gap: 14px; align-content: start; }
-      .x-panel h4 { margin: 0; font: var(--type-label); display: flex; justify-content: space-between; }
-      .x-filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; }
-      @media (max-width: 640px) { .x-filters { grid-template-columns: 1fr; } }
-      .x-tbl-wrap { overflow-x: auto; }
-      .x-tbl { width: 100%; border-collapse: collapse; font: var(--type-small); min-width: 640px; }
-      .x-tbl th { text-align: left; font: var(--type-caption); font-family: var(--x-mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--x-mute); border-bottom: 1px solid var(--x-line2); padding: 0; }
-      .x-tbl th button { all: unset; cursor: pointer; padding: 10px 8px; display: block; min-height: 24px; }
-      .x-tbl th button:focus-visible { outline: 2px solid var(--x-amber); }
-      .x-tbl th[aria-sort] button { color: var(--x-text); }
-      .x-tbl td { padding: 12px 8px; border-bottom: 1px solid var(--x-line); vertical-align: top; }
-      .x-tbl tbody tr { cursor: pointer; transition: background var(--dur-quick); }
-      .x-tbl tbody tr:hover { background: rgb(236 238 240 / 0.04); }
-      .x-tbl td.num { font-family: var(--x-mono); white-space: nowrap; }
-      .x-tbl small { display: block; color: var(--x-mute); }
-      .x-st { display: inline-block; font: var(--type-tag); border: 1px solid var(--x-line2); padding: 2px 8px; border-radius: var(--r-pill); white-space: nowrap; }
-      .x-st--won { border-color: var(--fill-system-green); color: #4fd39a; }
-      .x-st--lost { color: var(--x-mute); }
-      .x-due { list-style: none; margin: 0; padding: 0; display: grid; }
-      .x-due li { border-top: 1px solid var(--x-line); }
-      .x-due button { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 10px 2px; font: var(--type-small); }
-      .x-due button:focus-visible { outline: 2px solid var(--x-amber); }
-      .x-due small { color: var(--x-mute); font: var(--type-caption); }
-      .x-due .x-when { font: var(--type-caption); font-family: var(--x-mono); color: var(--x-zinc); align-self: center; }
-      .x-due .is-over .x-when { color: #ff8a73; }
-      .x-due .is-over button { box-shadow: inset 2px 0 0 #ff8a73; padding-left: 10px; }
-      .x-calc { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-      .x-calc .x-field--full { grid-column: 1 / -1; }
-      .x-calc__out { grid-column: 1 / -1; display: grid; gap: 4px; font: var(--type-small); border-top: 1px solid var(--x-line); padding-top: 10px; }
-      .x-calc__out div { display: flex; justify-content: space-between; }
-      .x-calc__out span:last-child { font-family: var(--x-mono); }
-      .x-calc__out .x-tot { font: var(--type-label); color: var(--x-amber); }
-      .x-empty { font: var(--type-small); color: var(--x-mute); padding: 8px 2px; }
-      .x-scrim { position: fixed; inset: 0; z-index: 60; background: rgb(0 0 0 / 0.55); opacity: 0; pointer-events: none; transition: opacity 300ms; }
-      .x-scrim.is-on { opacity: 1; pointer-events: auto; }
-      .x-drawer { position: fixed; top: 0; right: 0; bottom: 0; z-index: 61; width: min(460px, 100vw); background: var(--x-bg2); border-left: 1px solid var(--x-line2); transform: translateX(100%); transition: transform 500ms var(--ease-out); overflow-y: auto; padding: 24px; box-sizing: border-box; display: grid; gap: 18px; align-content: start; visibility: hidden; }
-      .x-drawer.is-on { transform: none; visibility: visible; }
-      .x-drawer__h { display: flex; gap: 12px; align-items: start; }
-      .x-drawer__h h3 { font: var(--type-heading); letter-spacing: -0.015em; flex: 1; }
-      .x-x { width: var(--tap); height: var(--tap); flex: none; border-radius: 50%; border: 1px solid var(--x-line2); background: transparent; color: var(--x-text); cursor: pointer; font-size: 18px; }
-      .x-dgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-      .x-dinfo { font: var(--type-small); color: var(--x-zinc); display: grid; gap: 4px; border-block: 1px solid var(--x-line); padding-block: 12px; }
-      .x-notes { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 1px solid var(--x-line2); display: grid; gap: 14px; }
-      .x-notes li { position: relative; font: var(--type-small); }
-      .x-notes li::before { content: ""; position: absolute; left: -18px; top: 5px; width: 7px; height: 7px; border-radius: 50%; background: var(--x-amber); }
-      .x-notes small { display: block; color: var(--x-mute); font-family: var(--x-mono); margin-bottom: 2px; }
-
-      /* estimator */
-      .x-est { border: 1px solid var(--x-line); border-radius: var(--r-l); background: var(--x-bg2); padding: clamp(20px, 4vw, 48px); display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 5vw, 64px); }
-      .x-est__in { display: grid; gap: 22px; align-content: start; }
-      .x-est__cap { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; }
-      .x-est input[type="range"] { width: 100%; min-height: var(--tap); accent-color: var(--x-amber); }
-      .x-seg { display: flex; flex-wrap: wrap; gap: 8px; }
-      .x-chipb { min-height: var(--tap); padding: 0 16px; border-radius: var(--r-pill); border: 1px solid var(--x-line2); background: transparent; color: var(--x-zinc); font: var(--type-label); cursor: pointer; transition: background var(--dur-quick), color var(--dur-quick), border-color var(--dur-quick); }
-      .x-chipb:hover { border-color: var(--x-zinc); color: var(--x-text); }
-      .x-chipb[aria-pressed="true"] { background: var(--x-amber); border-color: var(--x-amber); color: var(--x-amber-ink); }
-      .x-est__out { display: grid; gap: 18px; align-content: start; border-left: 1px solid var(--x-line); padding-left: clamp(24px, 5vw, 64px); }
-      .x-est__fig { font-weight: var(--weight-bold); font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; color: var(--x-amber); }
-      .x-est__word { font: var(--type-heading); color: var(--x-text); }
-      .x-est__rows { margin: 0; display: grid; }
-      .x-est__rows div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--x-line); font: var(--type-body); }
-      .x-est__rows dt { color: var(--x-mute); }
-      .x-est__rows dd { margin: 0; font-family: var(--x-mono); text-align: right; }
-      .x-est__rows .x-tot { font: var(--type-label); }
-      .x-est__rows .x-tot dd { color: var(--x-amber); }
-      @media (max-width: 860px) { .x-est { grid-template-columns: 1fr; } .x-est__out { border-left: 0; padding-left: 0; border-top: 1px solid var(--x-line); padding-top: 24px; } }
-
-      /* projects */
-      .x-filt { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-      .x-pj { columns: 3 280px; column-gap: 16px; }
-      .x-pj__it { break-inside: avoid; margin: 0 0 16px; position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--x-line); border-radius: var(--r-l); overflow: hidden; background: var(--x-bg2); cursor: zoom-in; color: var(--x-text); text-align: left; }
-      .x-pj__it[hidden] { display: none; }
-      .x-pj__it img { display: block; width: 100%; aspect-ratio: var(--ar, 1); object-fit: cover; transition: transform 900ms var(--ease-out); }
-      .x-pj__it:hover img, .x-pj__it:focus-visible img { transform: scale(1.06); }
-      .x-pj__it span { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 16px 14px; font: var(--type-small); background: linear-gradient(transparent, rgb(12 13 15 / 0.85)); display: grid; gap: 2px; }
-      .x-pj__it small { font: var(--type-caption); font-family: var(--x-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--x-amber); }
-      .x-lb { position: fixed; inset: 0; z-index: 90; background: rgb(8 9 10 / 0.94); display: grid; grid-template-rows: 1fr auto; place-items: center; padding: 64px 72px 24px; opacity: 0; pointer-events: none; transition: opacity 300ms; }
-      .x-lb.is-on { opacity: 1; pointer-events: auto; }
-      .x-lb__img { display: grid; place-items: center; width: 100%; height: 100%; min-height: 0; }
-      .x-lb__img img { max-width: 100%; max-height: calc(100svh - 140px); object-fit: contain; border-radius: var(--r-m); }
-      .x-lb__cap { font: var(--type-small); color: var(--x-zinc); text-align: center; padding-top: 14px; }
-      .x-lb .x-x { position: absolute; background: rgb(12 13 15 / 0.6); }
-      .x-lb__close { top: 16px; right: 16px; } .x-lb__prev { left: 16px; top: 50%; } .x-lb__next { right: 16px; top: 50%; }
-      @media (max-width: 640px) { .x-lb { padding: 64px 12px 24px; } .x-lb__prev, .x-lb__next { top: auto; bottom: 12px; } }
-
-      /* footer badge */
-      .x-foot__r { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: flex-end; }
-      .x-dev { display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); padding: 0 18px; border-radius: var(--r-pill); border: 1px solid var(--x-amber); background: #2a2114; color: var(--x-amber); font: var(--type-small); text-decoration: none; transition: background var(--dur-quick); }
-      .x-dev:hover { background: #3a2c18; }
-      .x-dev b { color: #fff; font-weight: var(--weight-bold); }
-
-      .x-btn--sm, .x-mv { min-height: var(--tap); }
-      .x-kc__t { min-height: var(--tap); }
-      .x-tbl th button { min-height: var(--tap); box-sizing: border-box; display: flex; align-items: center; }
-      .x-due button { min-height: var(--tap); }
-      .x-foot__links a { display: inline-flex; align-items: center; min-height: var(--tap); min-width: var(--tap); justify-content: center; padding: 0; }
-      .x-contact a.x-big, .x-contact a.link { display: inline-flex; align-items: center; min-height: var(--tap); }
-
-      @media (prefers-reduced-motion: reduce) {
-        .x-hero__img, .x-mq__track { animation: none; }
-        .x-rv, .x-title .x-ch, .x-w > span, .x-plant figure img { opacity: 1 !important; transform: none !important; transition: none !important; }
-        .x-proc__rail::after { transition: none; }
-        .x-cursor { display: none; }
-      }
-    </style>
-  <meta name="robots" content="noindex,nofollow"><style>body.is-crm main>section:not(#crm){display:none!important}body.is-crm #crm{padding-top:120px}body.is-crm .x-wa{display:none}#gate{position:fixed;inset:0;z-index:9999;background:#0b0c0e;display:grid;place-items:center;color:#fff;font-family:inherit}#gate form{display:grid;gap:14px;width:min(320px,86vw);text-align:center}#gate img{width:56px;margin:0 auto}#gate input{min-height:48px;padding:0 14px;border-radius:10px;border:1px solid #333;background:#16181b;color:#fff;font-size:18px;letter-spacing:.3em;text-align:center}#gate button{min-height:48px;border:0;border-radius:10px;background:#F2A33A;color:#111;font-weight:700}#gate small{color:#999}</style></head>
-  <body class="is-crm"><div id="gate"><form onsubmit="event.preventDefault();if(this.p.value==='2006'){document.getElementById('gate').remove();}else{this.querySelector('small').textContent='Wrong PIN';}"><img src="pentax-logo.png" alt="Pentax Ferro"><b>Pentax Command</b><small>Staff only. Enter PIN.</small><input name="p" type="password" inputmode="numeric" autocomplete="off" aria-label="PIN"><button>Enter</button></form></div>
-    <header class="x-hdr" id="hdr">
-      <div class="x-hdr__in">
-        <a class="x-mark" href="#top" aria-label="Pentax Ferro Incorporate, home">
-          <img src="pentax-logo.png" alt="" width="32" height="34" />
-          <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
-        </a>
-        <nav class="x-nav" aria-label="Main">
-          <a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#contact">Contact</a>
-        </nav>
-        <a class="x-btn x-btn--amber x-mag" href="#quote">Request a Quote</a>
+    <section data-p="dash">
+      <div class="kpis">
+        <div class="card kpi"><small>Open pipeline</small><b id="k1"></b><span id="k1s"></span></div>
+        <div class="card kpi"><small>Won this month</small><b id="k2"></b><span id="k2s"></span></div>
+        <div class="card kpi"><small>Win rate</small><b id="k3"></b><span>Won ÷ closed</span></div>
+        <div class="card kpi"><small>Follow-ups due</small><b id="k4"></b><span id="k4s"></span></div>
       </div>
-    </header>
+      <div class="grid2">
+        <div class="card funnel"><h2>Pipeline by stage</h2><div id="fun"></div></div>
+        <div class="card"><h2>Today's follow-ups</h2><div class="list" id="due"></div></div>
+      </div>
+      <div class="card" style="margin-top:14px"><h2>By product</h2><div class="funnel" id="byp"></div></div>
+    </section>
 
-    <div class="page" id="top">
-      <main class="main">
-        <section class="x-hero" aria-label="Introduction">
-          <img class="x-hero__img" src="hero-solar.jpg" alt="Galvanized solar mounting structures at golden hour" />
-          <div class="x-hero__in" id="hero">
-            <p class="x-hero__eye">Hot-dip galvanized steel · Mumbai · Est. 2006</p>
-            <h1 data-words>Steel that outlasts the sun.</h1>
-            <p class="x-hero__sub x-rv">Hot-dip galvanized solar mounting structures, cable support systems and engineered steel — designed on STAAD Pro, built to BIS, guaranteed for 25 years.</p>
-            <div class="x-hero__cta x-rv">
-              <a class="x-btn x-btn--amber x-mag" href="#quote">Request a Quote <svg class="x-arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-              <a class="x-btn x-mag" href="#solutions">Explore Solutions</a>
-            </div>
-            <div class="x-hero__side x-rv"><b>A Jenco Group company</b><span>Works at Wada, Dist. Palghar — in-house galvanizing, testing lab and design engineering.</span></div>
-          </div>
-        </section>
+    <section data-p="inbox" hidden><div class="card"><p style="margin:0 0 10px;color:var(--mute)">Quote requests from the website on this device. Accept one to move it into the pipeline.</p><div class="list" id="inbox"></div></div></section>
 
-        <section class="x-stats" aria-label="Pentax in figures">
-          <div class="x-stat x-rv"><span class="x-stat__fig"><small style="margin:0 6px 0 0">Since</small><span data-count data-from="1990" data-to="2006">2006</span></span><span class="x-stat__lbl">Galvanizing and fabricating steel</span></div>
-          <div class="x-stat x-rv"><span class="x-stat__fig"><span data-count data-to="25">25</span><small>yr</small></span><span class="x-stat__lbl">Design life</span></div>
-          <div class="x-stat x-rv"><span class="x-stat__fig"><span data-count data-to="10">10</span><small>yr</small></span><span class="x-stat__lbl">Maintenance-free assurance</span></div>
-          <div class="x-stat x-rv"><span class="x-stat__fig">80–<span data-count data-from="80" data-to="120">120</span><small>µm</small></span><span class="x-stat__lbl">Zinc coating thickness</span></div>
-          <div class="x-stat x-rv"><span class="x-stat__fig"><span data-count data-to="200">200</span><small>km/h</small></span><span class="x-stat__lbl">Wind loads designed for, up to</span></div>
-          <div class="x-stat x-rv"><span class="x-stat__fig">51–<span data-count data-from="51" data-to="100">100</span></span><span class="x-stat__lbl">People on the team</span></div>
-        </section>
+    <section data-p="board" hidden><div class="board" id="board"></div></section>
 
-        <section class="x-sec" id="problem" aria-labelledby="t-problem">
-          <p class="x-lbl"><b>01</b><span>The problem</span><span>Why structures fail early</span></p>
-          <div class="x-prob">
-            <div>
-              <h2 class="x-title" id="t-problem">Most steel fails long before its time.</h2>
-              <p class="x-lede x-rv" style="margin-top:28px">Solar plants are financed on 25 years of output. Structures built to a price, not a standard, rarely get there.</p>
-            </div>
-            <div class="x-prob__flow x-rv">
-              <div class="x-prob__col"><h3>Causes</h3><ol><li>Non-compliant steels</li><li>Ignored safe working loads</li><li>Unreliable coatings</li><li>Thin-gauge materials</li></ol></div>
-              <div class="x-prob__to" aria-hidden="true">→</div>
-              <div class="x-prob__col x-prob__col--out"><h3>Consequences</h3><ol><li>Corrosion</li><li>Solar generation interrupted before 25 years</li><li>Risk to public safety</li><li>Lost capital</li></ol></div>
-            </div>
-          </div>
-        </section>
+    <section data-p="leads" hidden>
+      <div class="tools"><input id="q" placeholder="Search name, company, place, phone"><select id="fs"><option value="">All stages</option></select><select id="fo"><option value="">All owners</option></select></div>
+      <div class="card tw" style="padding:0"><table><thead><tr><th data-s="name">Lead</th><th data-s="stage">Stage</th><th data-s="value">Value</th><th data-s="owner">Owner</th><th data-s="followUp">Follow-up</th></tr></thead><tbody id="tb"></tbody></table></div>
+    </section>
+  </main>
+</div>
 
-        <section class="x-sec" id="solutions" aria-labelledby="t-solutions">
-          <p class="x-lbl"><b>02</b><span>Solutions</span><span>Six product lines</span></p>
-          <div class="x-grid" style="margin-bottom:48px">
-            <h2 class="x-title" id="t-solutions" style="grid-column:1/span 8">Engineered steel, galvanized under one roof.</h2>
-            <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">From a single rooftop to a utility-scale plant, every structure is load-calculated, fabricated and dipped at our own works.</p>
-          </div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="dr" role="dialog" aria-modal="true"></aside>
+<div class="qt" id="qt"></div>
+<div class="toast" id="toast" role="status"></div>
 
-          <article class="x-solar x-rv">
-            <div class="x-solar__head">
-              <h3>Solar Module Mounting Structures</h3>
-              <p class="x-muted">Ground, rooftop, shed, ballasted and carport systems, each designed to the site's wind zone and built to MNRE and BIS norms.</p>
-            </div>
-            <div class="x-solar__types">
-              <div class="x-type"><span class="x-type__n">A — Ground mounted</span><h4>Single &amp; dual pole</h4><ul><li>RCC, ground-screw or rammed foundations</li><li>MNRE &amp; BIS norms</li><li>Minimum 30-year service life</li></ul></div>
-              <div class="x-type"><span class="x-type__n">B — Rooftop</span><h4>PENTA SOLAR range</h4><ul><li>Elevated up to 2500 mm</li><li>Long span; unequal beam and column</li><li>Super-elevated 3000–5000 mm</li><li>Dome and obstacle custom builds</li><li>Wind 100 / 120 / 150 / 180 km/h</li><li>Tilt 5–20°</li><li>No slab drilling; anti-theft locking</li></ul></div>
-              <div class="x-type"><span class="x-type__n">C — Industrial shed</span><h4>Tin / AC shed strut-rail</h4><ul><li>Leak-proof fixing to tin and AC sheet roofs</li></ul></div>
-              <div class="x-type"><span class="x-type__n">D — Ballasted</span><h4>Weighted frames</h4><ul><li>No roof penetration</li></ul></div>
-              <div class="x-type"><span class="x-type__n">E — Carport</span><h4>Single &amp; dual span</h4><ul><li>Wind 150 / 180 km/h</li><li>Tilt 5–10°</li></ul></div>
-            </div>
-          </article>
+<script>
+(function(){
+var PIN="2006";
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var gate=$("#gate");
+if(sessionStorage.getItem("pxOk"))gate.remove();
+$("#gateF").addEventListener("submit",function(e){e.preventDefault();if($("#pin").value===PIN){sessionStorage.setItem("pxOk","1");gate.remove();}else{$("#gmsg").textContent="Wrong PIN";$("#pin").value="";}});
+if(document.getElementById("pin"))$("#pin").focus();
 
-          <div class="x-cards">
-            <article class="x-card x-rv" tabindex="0"><p class="x-card__n"><span>02.2</span><span>CE certified</span></p><h3>Cable Trays, Fittings &amp; Supports</h3><div class="x-card__rev"><div><p>Ladder and perforated cable trays, fittings and utility channels for plants, refineries and infrastructure.</p></div></div></article>
-            <article class="x-card x-rv" tabindex="0"><p class="x-card__n"><span>02.3</span><span>Profiles</span></p><h3>Roll Formed Sections</h3><div class="x-card__rev"><div><p>Roll formed steel sections, galvanized for long outdoor service.</p></div></div></article>
-            <article class="x-card x-rv" tabindex="0"><p class="x-card__n"><span>02.4</span><span>Access</span></p><h3>Walkway Gratings, Stair Treads, Trench &amp; Drain Covers</h3><div class="x-card__rev"><div><p>Load-rated gratings, treads and covers for plants, ports and public works.</p></div></div></article>
-            <article class="x-card x-rv" tabindex="0"><p class="x-card__n"><span>02.5</span><span>Made to drawing</span></p><h3>General Customised Fabrications</h3><div class="x-card__rev"><div><p>Puddle flanges, cable support brackets and fabrications built to your drawings.</p></div></div></article>
-            <article class="x-card x-card--feat x-rv" tabindex="0"><p class="x-card__n"><span>02.6</span><span>Patented brand</span></p><h3>GBARZ — Zinc-coated Rebars</h3><div class="x-card__rev"><div><p>Zinc-coated reinforcement bars for RCC projects, patented by our CEO, Rajeev Ravi Kandhari.</p></div></div></article>
-            <article class="x-card x-rv" tabindex="0"><p class="x-card__n"><span>—</span><span>Your project</span></p><h3>Need a structure we haven't listed?</h3><div class="x-card__rev"><div><p>Send the load, span and site. Our design team will come back with a STAAD-checked proposal.</p><p><a class="x-btn x-btn--sm" href="#quote" style="margin-top:14px">Request a Quote</a></p></div></div></article>
-          </div>
-        </section>
+var STAGES=["New","Contacted","Site Survey","Quotation Sent","Negotiation","Won","Lost"];
+var OWNERS=["Arvind Bhavsar","Rubina","Ramdas Sonawane"];
+var PRODUCTS=["Solar — Ground mounted","Solar — Rooftop (PENTA SOLAR)","Solar — Industrial shed strut-rail","Solar — Ballasted","Solar — Carport","Cable trays, fittings & supports","Roll formed sections","Gratings, stair treads & walkways","Pre-engineered structures","GBARZ galvanized rebars","Other"];
+function pad(n){return(n<10?"0":"")+n}function iso(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+function add(n){var d=new Date();d.setDate(d.getDate()+n);return iso(d)}var TODAY=iso(new Date());
+function fd(s){if(!s)return"—";var p=s.split("-");return +p[2]+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][p[1]-1]}
+function L(v){v=+v||0;return v>=100?"₹"+(v/100).toFixed(2)+" Cr":"₹"+v.toFixed(1)+" L"}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function nid(){return"L"+Date.now().toString(36)+Math.random().toString(36).slice(2,5)}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove("on")},2800)}
 
-        <section class="x-sec" id="estimator" aria-labelledby="t-est">
-          <p class="x-lbl"><b>03</b><span>Estimator</span><span>Solar structure cost</span></p>
-          <div class="x-grid" style="margin-bottom:48px">
-            <h2 class="x-title" id="t-est" style="grid-column:1/span 8">Price your structure in ten seconds.</h2>
-            <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">Indicative ₹/W bands from Pentax's own listed prices, adjusted for the site's wind zone.</p>
-          </div>
-          <div class="x-est x-rv">
-            <div class="x-est__in">
-              <div class="x-field"><label for="e-kw">Plant capacity, kW</label>
-                <div class="x-est__cap"><input class="x-in x-in--box" id="e-kw" type="number" min="1" max="5000" step="1" value="100" inputmode="numeric" /><input id="e-kws" type="range" min="1" max="5000" step="1" value="100" aria-label="Plant capacity slider, kW" /></div></div>
-              <div class="x-field"><label for="e-type">Structure type</label><select class="x-in x-in--box" id="e-type">
-                <option value="4.5">Rooftop standard</option><option value="6.5">Elevated rooftop</option><option value="3">Ground mounted</option><option value="10">Carport</option><option value="11">Custom high-wind</option></select></div>
-              <div class="x-field"><span class="x-lab" id="e-wl">Wind zone</span><div class="x-seg" id="e-wind" role="group" aria-labelledby="e-wl">
-                <button class="x-chipb" type="button" data-m="1" aria-pressed="true">120 km/h</button><button class="x-chipb" type="button" data-m="1.08" aria-pressed="false">150 km/h</button><button class="x-chipb" type="button" data-m="1.15" aria-pressed="false">180 km/h</button></div></div>
-            </div>
-            <div class="x-est__out" aria-live="polite">
-              <div><p class="x-lab">Estimated structure cost, before GST</p><p class="x-est__fig" id="e-cost">₹0</p><p class="x-est__word" id="e-word"></p></div>
-              <dl class="x-est__rows">
-                <div><dt>Rate used</dt><dd id="e-rate">—</dd></div>
-                <div><dt>Approx. steel weight</dt><dd id="e-steel">—</dd></div>
-                <div><dt>GST 18%</dt><dd id="e-gst">—</dd></div>
-                <div class="x-tot"><dt>Total incl. GST</dt><dd id="e-tot">—</dd></div>
-              </dl>
-              <p class="x-muted" style="font:var(--type-small)">Indicative only. Final price after site survey and STAAD design.</p>
-              <div><button class="x-btn x-btn--amber x-mag" type="button" id="e-quote">Get exact quote <svg class="x-arrow" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
-            </div>
-          </div>
-        </section>
+var KEY="pentaxLeads";
+var leads;try{leads=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!leads){leads=[
+ {name:"Sample — 500 kW rooftop, Bhiwandi warehouse",company:"Sample Logistics",contact:"Sample contact",phone:"",email:"",product:PRODUCTS[1],location:"Bhiwandi",qty:"500 kW",stage:"Site Survey",value:18.5,owner:OWNERS[2],followUp:add(-1)},
+ {name:"Sample — Carport 120 kW, Pune",company:"Sample Realty",contact:"Sample contact",phone:"",email:"",product:PRODUCTS[4],location:"Pune",qty:"120 kW",stage:"Quotation Sent",value:14.2,owner:OWNERS[0],followUp:TODAY},
+ {name:"Sample — Ladder trays, refinery",company:"Sample EPC",contact:"Sample contact",phone:"",email:"",product:PRODUCTS[5],location:"Jamnagar",qty:"6,500 m",stage:"Negotiation",value:62,owner:OWNERS[0],followUp:add(3)},
+ {name:"Sample — 5 MW ground mount, Solapur",company:"Sample Developer",contact:"Sample contact",phone:"",email:"",product:PRODUCTS[0],location:"Solapur",qty:"5 MW",stage:"New",value:210,owner:OWNERS[1],followUp:add(1)},
+ {name:"Sample — GBARZ rebars, jetty",company:"Sample Marine",contact:"Sample contact",phone:"",email:"",product:PRODUCTS[9],location:"Ratnagiri",qty:"180 t",stage:"Won",value:36.5,owner:OWNERS[0],followUp:"",closed:TODAY}
+].map(function(l){l.id=nid();l.created=TODAY;l.notes=[{d:TODAY,t:"Sample lead — delete when you start."}];return l})}
+function save(){localStorage.setItem(KEY,JSON.stringify(leads))}
+function inbox(){try{return JSON.parse(localStorage.getItem("pentaxInbox")||"[]")}catch(e){return[]}}
+function setInbox(a){localStorage.setItem("pentaxInbox",JSON.stringify(a))}
 
-        <section class="x-sec" id="process" aria-labelledby="t-process">
-          <p class="x-lbl"><b>04</b><span>Process</span><span>From site to service</span></p>
-          <div class="x-grid" style="margin-bottom:56px">
-            <h2 class="x-title" id="t-process" style="grid-column:1/span 8">Every project runs the same five stages.</h2>
-            <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">Design, fabrication and galvanizing stay in one team, so what is simulated is what gets built.</p>
-          </div>
-          <ol class="x-proc">
-            <li class="x-rv"><span class="x-proc__k">Stage 1</span><div class="x-proc__rail"></div><p class="x-proc__n">01</p><h3>Site assessment</h3><p>3D layout and shadow analysis of the site before any steel is specified.</p></li>
-            <li class="x-rv"><span class="x-proc__k">Stage 2</span><div class="x-proc__rail"></div><p class="x-proc__n">02</p><h3>STAAD-analysed design</h3><p>Structures analysed in STAAD and modelled in CAD for site simulation and optimisation.</p></li>
-            <li class="x-rv"><span class="x-proc__k">Stage 3</span><div class="x-proc__rail"></div><p class="x-proc__n">03</p><h3>Manufacture &amp; supply</h3><p>Fabricated and supplied to the approved GA drawings and QAP.</p></li>
-            <li class="x-rv"><span class="x-proc__k">In-house</span><div class="x-proc__rail"></div><p class="x-proc__n">04</p><h3>Hot-dip galvanizing</h3><p>Dipped at our own plant, so coating quality never leaves our control.</p></li>
-            <li class="x-rv"><span class="x-proc__k">After</span><div class="x-proc__rail"></div><p class="x-proc__n">05</p><h3>After-sales service</h3><p>Support on site after handover, for the life of the structure.</p></li>
-          </ol>
-        </section>
+var view="dash",sort={k:"followUp",d:1};
+var titles={dash:"Dashboard",inbox:"Website inbox",board:"Pipeline",leads:"All leads"};
+$$(".nav").forEach(function(b){b.onclick=function(){view=b.dataset.v;$$(".nav").forEach(function(x){x.classList.toggle("on",x===b)});$$("[data-p]").forEach(function(p){p.hidden=p.dataset.p!==view});$("#vt").textContent=titles[view];render()}});
+STAGES.forEach(function(s){$("#fs").append(new Option(s,s))});OWNERS.forEach(function(s){$("#fo").append(new Option(s,s))});
+["#q","#fs","#fo"].forEach(function(s){$(s).oninput=render});
+$$("th[data-s]").forEach(function(th){th.onclick=function(){sort.d=sort.k===th.dataset.s?-sort.d:1;sort.k=th.dataset.s;render()}});
 
-        <section class="x-sec" id="projects" aria-labelledby="t-projects">
-          <p class="x-lbl"><b>05</b><span>Projects</span><span>From the field</span></p>
-          <h2 class="x-title" id="t-projects" style="margin-bottom:40px">Installed, loaded and standing.</h2>
-          <div class="x-filt" role="group" aria-label="Filter by sector">
-            <button class="x-chipb" type="button" data-f="all" aria-pressed="true">All</button><button class="x-chipb" type="button" data-f="Solar" aria-pressed="false">Solar</button><button class="x-chipb" type="button" data-f="Cable support" aria-pressed="false">Cable support</button><button class="x-chipb" type="button" data-f="Infrastructure" aria-pressed="false">Infrastructure</button>
-          </div>
-          <div class="x-pj" id="pj">
-            <button class="x-pj__it" type="button" data-s="Solar" style="--ar:4/5"><img src="rooftop-panels.jpg" alt="Elevated rooftop MMS with panels, Mumbai" loading="lazy" /><span><small>Solar</small>Elevated rooftop MMS, Mumbai</span></button>
-            <button class="x-pj__it" type="button" data-s="Solar"><img src="rooftop-structure.jpg" alt="Elevated rooftop structure on RCC pedestals, Mumbai" loading="lazy" /><span><small>Solar</small>Elevated rooftop structure with RCC pedestals, Mumbai</span></button>
-            <button class="x-pj__it" type="button" data-s="Solar" style="--ar:4/5"><img src="rooftop-install.jpg" alt="Crew installing a structure on a high-rise rooftop" loading="lazy" /><span><small>Solar</small>Installation in progress, high-rise rooftop</span></button>
-            <button class="x-pj__it" type="button" data-s="Solar" style="--ar:1200/607"><img src="long-span.jpg" alt="Long-span galvanized rooftop structure" loading="lazy" /><span><small>Solar</small>Long-span rooftop structure</span></button>
-            <button class="x-pj__it" type="button" data-s="Cable support" style="--ar:4/5"><img src="cable-tray.jpg" alt="Perforated cable tray run in a commercial building" loading="lazy" /><span><small>Cable support</small>Perforated cable tray run, commercial building</span></button>
-            <button class="x-pj__it" type="button" data-s="Infrastructure"><img src="walkway-wtp.jpg" alt="Galvanized walkway at a water treatment plant" loading="lazy" /><span><small>Infrastructure</small>Galvanized walkway, water treatment plant</span></button>
-          </div>
-          <p class="x-mq__cap">Photographs from Pentax Ferro installations.</p>
-        </section>
+function dueTag(l){if(!l.followUp||l.stage==="Won"||l.stage==="Lost")return"";if(l.followUp<TODAY)return'<span class="tag late">Overdue · '+fd(l.followUp)+'</span>';if(l.followUp===TODAY)return'<span class="tag today">Today</span>';return'<span class="tag">'+fd(l.followUp)+'</span>'}
+function open_(l){return l.stage!=="Won"&&l.stage!=="Lost"}
 
-        <section class="x-sec" id="plant" aria-labelledby="t-plant">
-          <p class="x-lbl"><b>06</b><span>Plant</span><span>Wada, Dist. Palghar</span></p>
-          <div class="x-plant">
-            <figure class="x-rv"><img src="plant-galvanizing.jpg" alt="Galvanized cable trays and gratings stacked in the factory" loading="lazy" /><figcaption>Galvanized cable trays and gratings, Wada works</figcaption></figure>
-            <div>
-              <h2 class="x-title" id="t-plant">Design, dip and test in one place.</h2>
-              <dl class="x-facts x-rv">
-                <div><dt>Location</dt><dd>Manufacturing units at Wada, Dist. Palghar, about 80 km from Mumbai</dd></div>
-                <div><dt>Coating</dt><dd>In-house hot-dip galvanizing</dd></div>
-                <div><dt>Testing</dt><dd>On-site testing laboratory</dd></div>
-                <div><dt>Design</dt><dd>Design engineering team working on STAAD Pro and CAD</dd></div>
-              </dl>
-            </div>
-          </div>
-        </section>
+function render(){
+ var ib=inbox();$("#inCt").hidden=!ib.length;$("#inCt").textContent=ib.length;
+ if(view==="dash"){
+  var op=leads.filter(open_),m=TODAY.slice(0,7),won=leads.filter(function(l){return l.stage==="Won"&&(l.closed||"").slice(0,7)===m}),
+  cw=leads.filter(function(l){return l.stage==="Won"}).length,cl=leads.filter(function(l){return l.stage==="Lost"}).length,
+  due=op.filter(function(l){return l.followUp&&l.followUp<=TODAY}).sort(function(a,b){return a.followUp<b.followUp?-1:1});
+  $("#k1").textContent=L(op.reduce(function(s,l){return s+(+l.value||0)},0));$("#k1s").textContent=op.length+" open leads";
+  $("#k2").textContent=L(won.reduce(function(s,l){return s+(+l.value||0)},0));$("#k2s").textContent=won.length+" deals";
+  $("#k3").textContent=cw+cl?Math.round(cw*100/(cw+cl))+"%":"—";
+  $("#k4").textContent=due.length;$("#k4s").textContent=due.filter(function(l){return l.followUp<TODAY}).length+" overdue";
+  var mx=Math.max.apply(null,STAGES.map(function(s){return leads.filter(function(l){return l.stage===s}).reduce(function(a,l){return a+(+l.value||0)},0)}).concat(1));
+  $("#fun").innerHTML=STAGES.map(function(s){var ls=leads.filter(function(l){return l.stage===s}),v=ls.reduce(function(a,l){return a+(+l.value||0)},0);return'<div class="row"><span>'+s+' ('+ls.length+')</span><div class="bar"><i style="width:'+(v/mx*100)+'%;'+(s==="Won"?"background:var(--green)":s==="Lost"?"background:#b9c0c9":"")+'"></i></div><b>'+L(v)+'</b></div>'}).join("");
+  $("#due").innerHTML=due.length?due.map(function(l){return'<div class="it" data-id="'+l.id+'"><div class="t"><b>'+esc(l.name)+'</b><small>'+esc(l.owner)+' · '+l.stage+'</small></div>'+dueTag(l)+'</div>'}).join(""):'<div class="empty">Nothing due. Nice.</div>';
+  var pv={};op.forEach(function(l){var k=(l.product||"Other").split(" — ")[0].split(",")[0];pv[k]=(pv[k]||0)+(+l.value||0)});var pm=Math.max.apply(null,Object.values(pv).concat(1));
+  $("#byp").innerHTML=Object.keys(pv).sort(function(a,b){return pv[b]-pv[a]}).map(function(k){return'<div class="row"><span>'+esc(k)+'</span><div class="bar"><i style="width:'+(pv[k]/pm*100)+'%;background:var(--amber)"></i></div><b>'+L(pv[k])+'</b></div>'}).join("")||'<div class="empty">No open leads.</div>';
+ }
+ if(view==="inbox"){
+  $("#inbox").innerHTML=ib.length?ib.slice().reverse().map(function(r){return'<div class="it" style="cursor:default"><div class="t"><b>'+esc(r.contact)+(r.company?" · "+esc(r.company):"")+'</b><small>'+esc(r.product)+(r.qty?" · "+esc(r.qty):"")+(r.location?" · "+esc(r.location):"")+' · '+fd(r.created)+'</small>'+(r.msg?'<small style="display:block">“'+esc(r.msg)+'”</small>':"")+'</div><button class="btn pri" data-acc="'+r.id+'">Accept</button><button class="btn ghost" data-del="'+r.id+'">✕</button></div>'}).join(""):'<div class="empty">No new website enquiries on this device.</div>';
+ }
+ if(view==="board"){
+  $("#board").innerHTML=STAGES.map(function(s){var ls=leads.filter(function(l){return l.stage===s});return'<div class="col" data-st="'+s+'"><h3>'+s+'<span>'+ls.length+'</span></h3>'+ls.map(function(l){return'<div class="lc" draggable="true" data-id="'+l.id+'"><b>'+esc(l.name)+'</b><small>'+esc(l.owner)+'</small>'+dueTag(l)+'<div class="v">'+L(l.value)+'</div></div>'}).join("")+'</div>'}).join("");
+  $$(".lc").forEach(function(c){c.ondragstart=function(e){e.dataTransfer.setData("text",c.dataset.id)}});
+  $$(".col").forEach(function(c){c.ondragover=function(e){e.preventDefault();c.classList.add("over")};c.ondragleave=function(){c.classList.remove("over")};c.ondrop=function(e){e.preventDefault();c.classList.remove("over");move(e.dataTransfer.getData("text"),c.dataset.st)}});
+ }
+ if(view==="leads"){
+  var q=$("#q").value.toLowerCase(),fs=$("#fs").value,fo=$("#fo").value;
+  var rows=leads.filter(function(l){return(!fs||l.stage===fs)&&(!fo||l.owner===fo)&&(!q||[l.name,l.company,l.location,l.phone,l.contact].join(" ").toLowerCase().indexOf(q)>-1)});
+  rows.sort(function(a,b){var x=a[sort.k]||"",y=b[sort.k]||"";if(sort.k==="value"){x=+x;y=+y}if(sort.k==="followUp"){x=x||"9";y=y||"9"}return(x>y?1:x<y?-1:0)*sort.d});
+  $("#tb").innerHTML=rows.length?rows.map(function(l){return'<tr data-id="'+l.id+'"><td><b>'+esc(l.name)+'</b><br><small style="color:var(--mute)">'+esc(l.company)+'</small></td><td>'+l.stage+'</td><td>'+L(l.value)+'</td><td>'+esc(l.owner)+'</td><td>'+(dueTag(l)||"—")+'</td></tr>'}).join(""):'<tr><td colspan="5" class="empty">No leads match.</td></tr>';
+ }
+}
+function get(id){return leads.filter(function(l){return l.id===id})[0]}
+function move(id,st){var l=get(id);if(!l||l.stage===st)return;l.stage=st;if(st==="Won"||st==="Lost")l.closed=TODAY;l.notes.push({d:TODAY,t:"Moved to "+st+"."});save();render();toast("Moved to "+st)}
 
-        <section class="x-sec" id="clients" aria-labelledby="t-clients">
-          <p class="x-lbl"><b>07</b><span>Trusted by</span><span>Clients and consultants</span></p>
-          <h2 class="x-title" id="t-clients" style="margin-bottom:48px">Specified by India's toughest buyers.</h2>
-          <div class="x-mq"><div class="x-mq__track"><ul aria-label="Clients">
-            <li>NTPC</li><li>PGCIL</li><li>ONGC</li><li>BARC</li><li>BHEL</li><li>EIL</li><li>Indian Navy</li><li>MES</li><li>BPCL</li><li>HPCL</li><li>IOCL</li><li>CPWD</li><li>Goa Shipyard</li><li>MCGM</li><li>MMRDA</li><li>MSRDC</li><li>DMRC</li><li>MMRCL</li><li>MDL</li><li>JNPT</li><li>Indian Railways</li><li>Mahanagar Gas</li><li>Reliance Industries</li><li>Tata Projects</li><li>Tata Power Solar</li><li>L&amp;T</li><li>Mahindra Susten</li><li>Shapoorji</li><li>Hiranandani</li><li>Bechtel</li><li>ABB</li><li>Siemens</li><li>Hyundai Heavy Industries</li><li>Samsung Engineering</li>
-          </ul></div></div>
-          <p class="x-mq__cap">Approved by consultants</p>
-          <div class="x-mq x-mq--rev"><div class="x-mq__track"><ul aria-label="Consultants">
-            <li>Engineers India Ltd</li><li>Technimont</li><li>Aker Solutions</li><li>Toyo Engineering</li><li>ThyssenKrupp</li><li>TCS</li><li>M.N. Dastur</li><li>PDIL</li><li>Technip KTI</li>
-          </ul></div></div>
-        </section>
+document.addEventListener("click",function(e){
+ var t=e.target.closest("[data-id]");if(t&&!e.target.closest(".drawer")){openLead(t.dataset.id);return}
+ var a=e.target.closest("[data-acc]");if(a){var ib=inbox(),r=ib.filter(function(x){return x.id===a.dataset.acc})[0];if(r){leads.unshift({id:nid(),name:(r.qty?r.qty+" ":"")+r.product+(r.company?", "+r.company:r.location?", "+r.location:""),company:r.company||"—",contact:r.contact,phone:r.phone,email:r.email,product:r.product,location:r.location,qty:r.qty,stage:"New",value:0,owner:OWNERS[0],followUp:add(1),created:r.created,notes:[{d:r.created,t:"Website quote request."+(r.msg?" "+r.msg:"")}]});setInbox(ib.filter(function(x){return x.id!==r.id}));save();render();toast("Added to pipeline")}return}
+ var d=e.target.closest("[data-del]");if(d){setInbox(inbox().filter(function(x){return x.id!==d.dataset.del}));render();return}
+});
+$("#scrim").onclick=close_;addEventListener("keydown",function(e){if(e.key==="Escape")close_()});
+function close_(){$("#dr").classList.remove("on");$("#scrim").classList.remove("on")}
+$("#add").onclick=function(){var l={id:nid(),name:"",company:"",contact:"",phone:"",email:"",product:PRODUCTS[0],location:"",qty:"",stage:"New",value:0,owner:OWNERS[0],followUp:add(1),created:TODAY,notes:[],_new:1};openLead(l)};
 
-        <section class="x-sec" id="company" aria-labelledby="t-company">
-          <p class="x-lbl"><b>08</b><span>Leadership</span><span>A Jenco Group company</span></p>
-          <h2 class="x-title" id="t-company" style="margin-bottom:48px">Over a century of steel experience at the table.</h2>
-          <div class="x-team">
-            <article class="x-person x-person--lead x-rv"><div class="x-mono-c" aria-hidden="true">RK</div><p class="x-person__role">CEO</p><h3>Rajeev Ravi Kandhari</h3><ul><li>MBA, Mumbai; Diploma in New &amp; Emerging Business Strategies, IIM Ahmedabad</li><li>30 years in structural steel</li><li>Core committee member, BIS MTD 24 (surface coatings &amp; corrosion protection)</li><li>Associated with ILZDA and the Galvanizers Association of Australia</li><li>Patented GBARZ zinc-coated rebars</li><li>Published in Engineering Chronicles, Minerals &amp; Metals Review, Indian Express</li></ul></article>
-            <article class="x-person x-rv"><div class="x-mono-c" aria-hidden="true">NK</div><p class="x-person__role">Director, Finance &amp; Admin</p><h3>Mrs. Nirmala Ravi Kandhari</h3><ul><li>M.Com</li><li>35 years of experience</li></ul></article>
-            <article class="x-person x-rv"><div class="x-mono-c" aria-hidden="true">AB</div><p class="x-person__role">Marketing Head</p><h3>Arvind Bhavsar</h3><ul><li>20+ years with Pentax</li><li>B2B sales across infrastructure, renewables and oil &amp; gas</li></ul></article>
-            <article class="x-person x-rv"><div class="x-mono-c" aria-hidden="true">RS</div><p class="x-person__role">Technical Head</p><h3>Ramdas Sonawane</h3><ul><li>B.E. Civil</li><li>STAAD structural design</li><li>Leads R&amp;D</li></ul></article>
-          </div>
-        </section>
+function openLead(idOrLead){
+ var l=typeof idOrLead==="string"?get(idOrLead):idOrLead;if(!l)return;
+ var opt=function(list,v){return list.map(function(x){return'<option'+(x===v?" selected":"")+'>'+esc(x)+'</option>'}).join("")};
+ var ph=(l.phone||"").replace(/[^\d]/g,"");if(ph.length===10)ph="91"+ph;
+ $("#dr").innerHTML='<div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:20px;margin:0">'+(l._new?"New lead":"Lead")+'</h2><button class="btn ghost" id="x">✕</button></div>'+
+ (l._new?"":'<div class="acts">'+(ph?'<a class="btn" href="tel:+'+ph+'">Call</a><a class="btn" target="_blank" rel="noopener" href="https://wa.me/'+ph+'?text='+encodeURIComponent("Hello "+(l.contact||"")+", this is Pentax Ferro Incorporate regarding your enquiry for "+l.product+".")+'">WhatsApp</a>':"")+(l.email?'<a class="btn" href="mailto:'+esc(l.email)+'">Email</a>':"")+'<button class="btn" id="qbtn">Quotation PDF</button></div>')+
+ '<div class="f"><label>Lead title</label><input id="d-name" value="'+esc(l.name)+'" placeholder="e.g. 500 kW rooftop, Bhiwandi"></div>'+
+ '<div class="f2"><div class="f"><label>Company</label><input id="d-company" value="'+esc(l.company)+'"></div><div class="f"><label>Contact person</label><input id="d-contact" value="'+esc(l.contact)+'"></div></div>'+
+ '<div class="f2"><div class="f"><label>Phone</label><input id="d-phone" inputmode="tel" value="'+esc(l.phone)+'"></div><div class="f"><label>Email</label><input id="d-email" value="'+esc(l.email)+'"></div></div>'+
+ '<div class="f"><label>Product</label><select id="d-product">'+opt(PRODUCTS,l.product)+'</select></div>'+
+ '<div class="f2"><div class="f"><label>Location</label><input id="d-location" value="'+esc(l.location)+'"></div><div class="f"><label>Capacity / quantity</label><input id="d-qty" value="'+esc(l.qty)+'"></div></div>'+
+ '<div class="f2"><div class="f"><label>Stage</label><select id="d-stage">'+opt(STAGES,l.stage)+'</select></div><div class="f"><label>Value (₹ lakh)</label><input id="d-value" type="number" step="0.1" value="'+(+l.value||0)+'"></div></div>'+
+ '<div class="f2"><div class="f"><label>Owner</label><select id="d-owner">'+opt(OWNERS,l.owner)+'</select></div><div class="f"><label>Next follow-up</label><input id="d-followUp" type="date" value="'+(l.followUp||"")+'"></div></div>'+
+ '<div class="f"><label>Add a note</label><textarea id="d-note" rows="2" placeholder="Call summary, site survey result…"></textarea></div>'+
+ '<div style="display:flex;gap:8px"><button class="btn pri" id="sv">Save</button>'+(l._new?"":'<button class="btn" id="del" style="color:var(--red);margin-left:auto">Delete</button>')+'</div>'+
+ '<div class="notes" style="margin-top:18px"><h2>History</h2>'+(l.notes.slice().reverse().map(function(n){return'<p><small>'+fd(n.d)+'</small> · '+esc(n.t)+'</p>'}).join("")||'<p><small>No notes yet.</small></p>')+'</div>';
+ $("#dr").classList.add("on");$("#scrim").classList.add("on");
+ $("#x").onclick=close_;
+ $("#sv").onclick=function(){var old=l.stage;["name","company","contact","phone","email","product","location","qty","stage","owner","followUp"].forEach(function(k){l[k]=$("#d-"+k).value.trim()});l.value=+$("#d-value").value||0;
+  if(!l.name){$("#d-name").focus();toast("Add a lead title");return}
+  if(old!==l.stage&&!l._new){l.notes.push({d:TODAY,t:"Moved to "+l.stage+"."});if(l.stage==="Won"||l.stage==="Lost")l.closed=TODAY}
+  var n=$("#d-note").value.trim();if(n)l.notes.push({d:TODAY,t:n});
+  if(l._new){delete l._new;l.notes.push({d:TODAY,t:"Lead created."});leads.unshift(l)}save();close_();render();toast("Saved")};
+ var db=$("#del");if(db)db.onclick=function(){if(confirm("Delete this lead?")){leads=leads.filter(function(x){return x!==l});save();close_();render();toast("Deleted")}};
+ var qb=$("#qbtn");if(qb)qb.onclick=function(){quote(l)};
+}
 
-        <section class="x-sec" id="quality" aria-labelledby="t-quality">
-          <p class="x-lbl"><b>09</b><span>Quality</span><span>Certified systems</span></p>
-          <div class="x-grid" style="margin-bottom:48px">
-            <h2 class="x-title" id="t-quality" style="grid-column:1/span 8">Built to the standard, then tested against it.</h2>
-            <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">BIS-approved steels, galvanizing per BIS, and every structure validated in STAAD Pro.</p>
-          </div>
-          <div class="x-certs">
-            <div class="x-cert x-rv"><b>ISO 9001</b><span>Quality management</span></div>
-            <div class="x-cert x-rv"><b>ISO 14001:2015</b><span>Environmental management</span></div>
-            <div class="x-cert x-rv"><b>ISO 45001</b><span>Occupational health &amp; safety</span></div>
-            <div class="x-cert x-rv"><b>CE</b><span>CE marking</span></div>
-          </div>
-          <div class="x-vision x-rv"><p class="x-lbl" style="border:0;margin:0;padding:0">Vision</p><blockquote>To be the leading provider of sustainable galvanized steel solutions, offering long-lasting, maintenance-free applications that protect both assets and the environment.</blockquote></div>
-        </section>
+function quote(l){
+ var no="PFI/Q/"+TODAY.replace(/-/g,"").slice(2)+"/"+l.id.slice(-4).toUpperCase(),amt=(+l.value||0)*1e5,gst=amt*0.18;
+ var f=function(v){return"₹"+Math.round(v).toLocaleString("en-IN")};
+ $("#qt").innerHTML='<div style="display:flex;justify-content:space-between;border-bottom:3px solid #1d4f9c;padding-bottom:12px"><div style="display:flex;gap:12px;align-items:center"><img src="pentax-logo.png" style="width:48px"><div><b style="font-size:20px">PENTAX FERRO INCORPORATE</b><br>A Jenco Group company · GSTIN 27AEIPK1060Q1Z6<br>801, Palm Spring Centre, Link Road, Malad West, Mumbai 400064<br>+91 22 6982 7000 · info@pentaxferro.com</div></div><div style="text-align:right"><b style="font-size:18px">QUOTATION</b><br>No. '+no+'<br>Date: '+fd(TODAY)+' '+TODAY.slice(0,4)+'<br>Valid 15 days</div></div>'+
+ '<p style="margin-top:18px"><b>To:</b> '+esc(l.contact)+', '+esc(l.company)+'<br>'+esc(l.location)+'</p>'+
+ '<table style="width:100%;border-collapse:collapse;margin-top:12px"><tr style="background:#eef1f5"><th>#</th><th>Description</th><th>Qty / capacity</th><th style="text-align:right">Amount</th></tr><tr><td>1</td><td>'+esc(l.product)+' — hot-dip galvanized as per IS 4759 / ISO 1461, supply ex-works Wada</td><td>'+esc(l.qty)+'</td><td style="text-align:right">'+f(amt)+'</td></tr><tr><td></td><td colspan="2" style="text-align:right">GST 18%</td><td style="text-align:right">'+f(gst)+'</td></tr><tr><td></td><td colspan="2" style="text-align:right"><b>Total</b></td><td style="text-align:right"><b>'+f(amt+gst)+'</b></td></tr></table>'+
+ '<p style="margin-top:18px"><b>Terms:</b> Prices ex-works Wada. Freight, unloading and installation extra unless stated. Delivery as per agreed schedule after PO and advance. Payment terms as per PO.</p><p style="margin-top:40px">For Pentax Ferro Incorporate<br><br><br>Authorised signatory</p>';
+ window.print();
+}
 
-        <section class="x-sec" id="quote" aria-labelledby="t-quote">
-          <p class="x-lbl"><b>RFQ</b><span>Request a quote</span><span>Reply within one working day</span></p>
-          <div class="x-quote">
-            <div>
-              <h2 class="x-title" id="t-quote">Tell us about the site.</h2>
-              <p class="x-lede x-rv" style="margin-top:24px">Share the product, location and capacity. Our design team will size the structure and send a quotation.</p>
-            </div>
-            <div class="x-form x-rv" id="qform" role="group" aria-label="Quote request">
-              <div class="x-field"><label for="q-name">Name *</label><input class="x-in" id="q-name" autocomplete="name" /></div>
-              <div class="x-field"><label for="q-company">Company</label><input class="x-in" id="q-company" autocomplete="organization" /></div>
-              <div class="x-field"><label for="q-phone">Phone *</label><input class="x-in" id="q-phone" type="tel" autocomplete="tel" /></div>
-              <div class="x-field"><label for="q-email">Email</label><input class="x-in" id="q-email" type="email" autocomplete="email" /></div>
-              <div class="x-field"><label for="q-product">Product</label><select class="x-in" id="q-product" data-products></select></div>
-              <div class="x-field"><label for="q-loc">Project location</label><input class="x-in" id="q-loc" /></div>
-              <div class="x-field x-field--full"><label for="q-qty">Capacity / quantity</label><input class="x-in" id="q-qty" placeholder="e.g. 500 kW, or 2,000 m of tray" /></div>
-              <div class="x-field x-field--full"><label for="q-msg">Message</label><textarea class="x-in" id="q-msg"></textarea></div>
-              <div class="x-form__foot"><button class="x-btn x-btn--amber x-mag" type="button" id="q-send">Send request</button><span class="x-err" id="q-err" role="alert"></span></div>
-            </div>
-          </div>
-        </section>
-        <section class="x-sec" id="crm" aria-labelledby="t-crm">
-          <p class="x-lbl"><b>10</b><span>CRM</span><span>Pentax Command</span></p>
-          <div class="x-grid" style="margin-bottom:40px">
-            <h2 class="x-title" id="t-crm" style="grid-column:1/span 8">Every enquiry, from first call to won order.</h2>
-            <p class="x-lede x-rv" style="grid-column:9/-1;align-self:end">Quote requests above land here as new leads. Data lives in this browser tab only: export a CSV before closing, import it to pick up again.</p>
-          </div>
-          <div class="x-crm x-rv">
-            <div class="x-crm__bar">
-              <h3>Pentax Command</h3><span class="x-tag">Demo data</span>
-              <div class="x-crm__acts">
-                <button class="x-btn x-btn--sm" type="button" id="c-new">New lead</button>
-                <button class="x-btn x-btn--sm" type="button" id="c-exp">Export CSV</button>
-                <button class="x-btn x-btn--sm" type="button" id="c-imp">Import CSV</button>
-                <input type="file" id="c-file" accept=".csv,text/csv" hidden />
-              </div>
-            </div>
-            <div class="x-kpis">
-              <div class="x-kpi"><span class="x-lab">Total leads</span><b id="k-total">0</b></div>
-              <div class="x-kpi"><span class="x-lab">Pipeline value</span><b id="k-pipe">₹0</b></div>
-              <div class="x-kpi"><span class="x-lab">Won value</span><b id="k-won">₹0</b></div>
-              <div class="x-kpi"><span class="x-lab">Conversion</span><b id="k-conv">0%</b></div>
-            </div>
-            <div class="x-board" id="board" aria-label="Pipeline"></div>
-            <div class="x-crm__split">
-              <div class="x-panel">
-                <h4><span>All leads</span><span class="x-muted" id="t-count"></span></h4>
-                <div class="x-filters">
-                  <input class="x-in x-in--box" id="f-q" type="search" placeholder="Search lead, company, location" aria-label="Search leads" />
-                  <select class="x-in x-in--box" id="f-prod" aria-label="Filter by product"><option value="">All products</option></select>
-                  <select class="x-in x-in--box" id="f-stage" aria-label="Filter by stage"><option value="">All stages</option></select>
-                </div>
-                <div class="x-tbl-wrap"><table class="x-tbl"><thead><tr>
-                  <th data-k="name"><button type="button">Lead</button></th><th data-k="product"><button type="button">Product</button></th><th data-k="stage"><button type="button">Stage</button></th><th data-k="value"><button type="button">Value</button></th><th data-k="assignee"><button type="button">Owner</button></th><th data-k="followUp"><button type="button">Follow-up</button></th>
-                </tr></thead><tbody id="tbody"></tbody></table></div>
-              </div>
-              <div style="display:grid;gap:20px">
-                <div class="x-panel"><h4><span>Follow-ups due</span><span class="x-muted">Next 7 days</span></h4><ul class="x-due" id="due"></ul></div>
-                <div class="x-panel">
-                  <h4><span>Quick quote</span><span class="x-muted">GST 18%</span></h4>
-                  <div class="x-calc">
-                    <div class="x-field x-field--full"><label for="cq-lead">Lead</label><select class="x-in x-in--box" id="cq-lead"></select></div>
-                    <div class="x-field x-field--full"><label for="cq-w">Structure weight, kg</label><input class="x-in x-in--box" id="cq-w" type="number" min="0" value="18000" /></div>
-                    <div class="x-field"><label for="cq-r">Steel ₹/kg</label><input class="x-in x-in--box" id="cq-r" type="number" min="0" value="78" /></div>
-                    <div class="x-field"><label for="cq-g">Galvanizing ₹/kg</label><input class="x-in x-in--box" id="cq-g" type="number" min="0" value="22" /></div>
-                    <div class="x-calc__out" aria-live="polite"><div><span>Subtotal</span><span id="cq-sub">—</span></div><div><span>GST 18%</span><span id="cq-gst">—</span></div><div class="x-tot"><span>Total</span><span id="cq-tot">—</span></div></div>
-                    <button class="x-btn x-btn--amber x-btn--sm x-field--full" type="button" id="cq-write" style="justify-content:center">Write value to lead</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <div class="x-scrim" id="scrim"></div>
-        <aside class="x-drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" aria-hidden="true"></aside>
+$("#exp").onclick=function(){var cols=["name","company","contact","phone","email","product","location","qty","stage","value","owner","followUp","created"];var csv=[cols.join(",")].concat(leads.map(function(l){return cols.map(function(c){return'"'+String(l[c]==null?"":l[c]).replace(/"/g,'""')+'"'}).join(",")})).join("\n");var a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv"}));a.download="pentax-leads-"+TODAY+".csv";a.click();toast("Exported "+leads.length+" leads")};
+$("#imp").onclick=function(){$("#file").click()};
+$("#file").onchange=function(e){var fl=e.target.files[0];if(!fl)return;var r=new FileReader();r.onload=function(){var rows=String(r.result).replace(/^\ufeff/,"").split(/\r?\n/).filter(Boolean).map(function(line){var out=[],cur="",q=false;for(var i=0;i<line.length;i++){var c=line[i];if(q){if(c==='"'&&line[i+1]==='"'){cur+='"';i++}else if(c==='"')q=false;else cur+=c}else if(c==='"')q=true;else if(c===","){out.push(cur);cur=""}else cur+=c}out.push(cur);return out});var h=rows.shift(),n=0;rows.forEach(function(r){var l={id:nid(),notes:[{d:TODAY,t:"Imported from CSV."}]};h.forEach(function(k,i){l[k]=r[i]});l.value=+l.value||0;if(l.name){leads.push(l);n++}});save();render();toast("Imported "+n+" leads");e.target.value=""};r.readAsText(fl)};
 
-        <section class="x-sec" id="contact" aria-labelledby="t-contact">
-          <p class="x-lbl"><b>11</b><span>Contact</span><span>Mumbai · Wada</span></p>
-          <h2 class="x-title" id="t-contact" style="margin-bottom:48px">Talk to the people who build it.</h2>
-          <div class="x-contact">
-            <div><p class="x-lab">Registered office</p><address>801, 8th Floor, Palm Spring Centre, Link Road, Malad West, Mumbai 400064</address><p class="x-lab" style="margin-top:16px">Works</p><address>Gat No. 11/12, Village Khupri, Khanivali Road, Wada, Dist. Palghar, Maharashtra</address></div>
-            <div><p class="x-lab">Call</p><a class="x-big" href="tel:+912269827000">+91 22 6982 7000</a><p class="x-lab" style="margin-top:12px">Email</p><a class="x-big" href="mailto:info@pentaxferro.com">info@pentaxferro.com</a><p class="x-lab" style="margin-top:12px">WhatsApp</p><a class="x-big" href="https://wa.me/918424022515" target="_blank" rel="noopener">+91 84240 22515</a></div>
-            <div><p class="x-lab">Operations &amp; project coordination</p><p class="x-big" style="font-weight:500;font-size:clamp(20px,2vw,26px);letter-spacing:-0.02em">Rubina</p><p class="x-lab" style="margin-top:12px">GSTIN</p><p class="x-mono">27AEIPK1060Q1Z6</p><p class="x-lab" style="margin-top:12px">Group</p><p>A <a class="link" href="https://jencogalva.com/" target="_blank" rel="noopener">Jenco Group</a> company</p></div>
-          </div>
-        </section>
-      </main>
-      <footer class="x-foot">
-        <div style="display:grid;gap:20px">
-          <a class="x-mark" href="#top" aria-label="Pentax Ferro Incorporate, back to top">
-            <img src="pentax-logo.png" alt="" width="32" height="34" />
-            <span class="x-mark__t"><b>PENTAX</b><span>FERRO INCORPORATE</span></span>
-          </a>
-          <nav class="x-foot__links" aria-label="Footer"><a href="#solutions">Solutions</a><a href="#projects">Projects</a><a href="#company">Company</a><a href="#quality">Quality</a><a href="#quote">Quote</a><a href="crm.html" rel="nofollow">Staff</a><a href="#contact">Contact</a></nav>
-          <p>© Pentax Ferro Incorporate · A Jenco Group company · GSTIN 27AEIPK1060Q1Z6</p>
-        </div>
-        <div class="x-foot__r"><p>Concept redesign proposal.</p><a class="x-dev" href="https://github.com/dev-thakur77" target="_blank" rel="noopener">Built by : <b>Dev Thakur</b></a></div>
-      </footer>
-    </div>
-    <a class="x-wa" href="https://wa.me/918424022515" target="_blank" rel="noopener" aria-label="Chat on WhatsApp, +91 84240 22515"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
-    <div class="x-lb" id="lb" role="dialog" aria-modal="true" aria-label="Project photo" aria-hidden="true">
-      <div class="x-lb__img" id="lb-img"></div><p class="x-lb__cap" id="lb-cap"></p>
-      <button class="x-x x-lb__close" type="button" aria-label="Close" data-lb="0">×</button><button class="x-x x-lb__prev" type="button" aria-label="Previous photo" data-lb="-1">‹</button><button class="x-x x-lb__next" type="button" aria-label="Next photo" data-lb="1">›</button>
-    </div>
-    <div class="x-toast" id="toast" role="status" aria-live="polite"></div>
-    <div class="x-cursor" id="cursor" aria-hidden="true"></div>
-    <script src="hark.js"></script>
-    <script>
-      (function () {
-        var RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-        var FINE = matchMedia("(hover: hover) and (pointer: fine)").matches;
-        var $ = function (s, r) { return (r || document).querySelector(s); };
-        var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-        function h(tag, a) {
-          var e = document.createElement(tag), k, v;
-          for (k in a || {}) { v = a[k]; if (v == null || v === false) continue;
-            if (k === "class") e.className = v; else if (k === "text") e.textContent = v;
-            else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), v); else e.setAttribute(k, v === true ? "" : v); }
-          for (var i = 2; i < arguments.length; i++) [].concat(arguments[i]).forEach(function (c) { if (c != null) e.append(c instanceof Node ? c : String(c)); });
-          return e;
-        }
-
-        /* header */
-        var hdr = $("#hdr");
-        function onScroll() { hdr.classList.toggle("is-scrolled", scrollY > 24); }
-        addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
-        /* hero words */
-        $$("[data-words]").forEach(function (el) {
-          var words = el.textContent.trim().split(/\s+/); el.setAttribute("aria-label", words.join(" ")); el.textContent = "";
-          words.forEach(function (w, i) {
-            var inner = h("span", { text: w, "aria-hidden": "true" }); inner.style.transitionDelay = 0.2 + i * 0.1 + "s";
-            if (w === "sun.") inner.style.color = "var(--x-amber)";
-            el.append(h("span", { class: "x-w" }, inner), " ");
-          });
-        });
-        requestAnimationFrame(function () { requestAnimationFrame(function () { $("#hero").classList.add("is-in"); }); });
-
-        /* split titles */
-        $$(".x-title").forEach(function (el) {
-          var txt = el.textContent.trim(), n = 0; el.setAttribute("aria-label", txt); el.textContent = "";
-          txt.split(" ").forEach(function (w, wi) {
-            var wd = h("span", { class: "x-wd", "aria-hidden": "true" });
-            w.split("").forEach(function (c) { var s = h("span", { class: "x-ch", text: c }); s.style.setProperty("--i", n++); wd.append(s); });
-            if (wi) el.append(" "); el.append(wd);
-          });
-        });
-
-        /* counters */
-        function count(el) {
-          var to = +el.dataset.to, from = +(el.dataset.from || 0), t0 = performance.now(), d = 1800;
-          if (RM) { el.textContent = to; return; }
-          el.textContent = from;
-          (function step(t) { var p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3); el.textContent = Math.round(from + (to - from) * e); if (p < 1) requestAnimationFrame(step); })(t0);
-        }
-
-        /* reveal */
-        var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) {
-          es.forEach(function (en) { if (!en.isIntersecting) return; var t = en.target; t.classList.add("is-in"); if (t.hasAttribute("data-count")) count(t); io.unobserve(t); });
-        }, { threshold: 0.15, rootMargin: "0px 0px -6% 0px" }) : null;
-        $$(".x-rv, .x-title, [data-count], .x-plant figure").forEach(function (el, i) {
-          if (el.classList.contains("x-rv")) { var sib = el.parentNode ? $$(":scope > .x-rv", el.parentNode).indexOf(el) : 0; el.style.transitionDelay = Math.min(sib, 5) * 80 + "ms"; }
-          if (io && !RM) io.observe(el); else el.classList.add("is-in");
-        });
-
-        /* marquee */
-        $$(".x-mq__track").forEach(function (t) { var c = t.firstElementChild.cloneNode(true); c.setAttribute("aria-hidden", "true"); c.removeAttribute("aria-label"); t.append(c); });
-
-        /* magnetic + cursor */
-        if (FINE && !RM) {
-          $$(".x-mag").forEach(function (b) {
-            b.addEventListener("mousemove", function (e) { var r = b.getBoundingClientRect(); b.style.transform = "translate(" + (e.clientX - r.left - r.width / 2) * 0.25 + "px," + (e.clientY - r.top - r.height / 2) * 0.35 + "px)"; });
-            b.addEventListener("mouseleave", function () { b.style.transform = ""; });
-          });
-          var cur = $("#cursor"), cx = 0, cy = 0, tx = 0, ty = 0;
-          addEventListener("mousemove", function (e) { tx = e.clientX; ty = e.clientY; cur.classList.add("is-on"); cur.classList.toggle("is-big", !!e.target.closest("a, button, select, input, textarea, .x-kc, tr")); });
-          document.addEventListener("mouseleave", function () { cur.classList.remove("is-on"); });
-          (function loop() { cx += (tx - cx) * 0.25; cy += (ty - cy) * 0.25; cur.style.transform = "translate(" + cx + "px," + cy + "px)"; requestAnimationFrame(loop); })();
-        }
-
-        /* toast */
-        var toastT;
-        function toast(msg) { var t = $("#toast"); t.textContent = msg; t.classList.add("is-on"); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove("is-on"); }, 3600); }
-
-        /* ---------- CRM ---------- */
-        var PRODUCTS = ["Solar — Ground mounted", "Solar — Rooftop (PENTA SOLAR)", "Solar — Industrial shed strut-rail", "Solar — Ballasted", "Solar — Carport", "Cable trays, fittings & supports", "Roll formed sections", "Gratings, stair treads & covers", "Customised fabrications", "GBARZ zinc-coated rebars"];
-        var STAGES = ["New", "Contacted", "Site Survey", "Quotation Sent", "Negotiation", "Won", "Lost"];
-        var OWNERS = ["Arvind Bhavsar", "Rubina", "Ramdas Sonawane"];
-        function pad(n) { return (n < 10 ? "0" : "") + n; }
-        function iso(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
-        function addDays(n) { var d = new Date(); d.setDate(d.getDate() + n); return iso(d); }
-        var TODAY = iso(new Date());
-        function fmtDate(s) { if (!s) return "—"; var p = s.split("-"); var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+p[1] - 1]; return +p[2] + " " + m; }
-        function L(v) { v = +v || 0; return v >= 100 ? "₹" + (v / 100).toFixed(2) + " Cr" : "₹" + v.toFixed(1) + " L"; }
-        function inr(v) { return "₹" + Math.round(v).toLocaleString("en-IN"); }
-        var uid = 0; function nid() { return "L" + Date.now().toString(36) + (uid++); }
-
-        function seed(name, company, contact, product, location, qty, stage, value, owner, fu, notes) {
-          return { id: nid(), name: name, company: company, contact: contact, phone: "+91 98XXX XXXXX", email: "demo@example.com", product: product, location: location, qty: qty, stage: stage, value: value, assignee: owner, followUp: fu, created: addDays(-20), notes: notes };
-        }
-        var leads = [
-          seed("Demo — 500 kW rooftop, Bhiwandi warehouse", "Demo Logistics Parks", "Sample contact", PRODUCTS[1], "Bhiwandi, Thane", "500 kW", "Site Survey", 18.5, "Ramdas Sonawane", addDays(-2), [{ d: addDays(-12), t: "Enquiry via website; RCC roof, 4 m parapet." }, { d: addDays(-5), t: "Survey slot agreed; shadow analysis pending." }]),
-          seed("Demo — Carport 120 kW, Pune IT park", "Demo Tech Realty", "Sample contact", PRODUCTS[4], "Hinjewadi, Pune", "120 kW, dual span", "Quotation Sent", 14.2, "Arvind Bhavsar", addDays(0), [{ d: addDays(-8), t: "GA drawing shared; 180 km/h wind zone." }]),
-          seed("Demo — Cable trays, refinery expansion, Gujarat", "Demo Refining EPC", "Sample contact", PRODUCTS[5], "Jamnagar, Gujarat", "6,500 m ladder tray", "Negotiation", 62, "Arvind Bhavsar", addDays(3), [{ d: addDays(-15), t: "Tender documents received from EPC." }, { d: addDays(-3), t: "Price discussion; client asking 3% revision." }]),
-          seed("Demo — 5 MW ground mount, Solapur", "Demo Solar Developer", "Sample contact", PRODUCTS[0], "Solapur, Maharashtra", "5 MW, dual pole", "New", 210, "Rubina", addDays(1), [{ d: addDays(-1), t: "Lead from referral; awaiting soil report." }]),
-          seed("Demo — Walkway gratings, port terminal, Navi Mumbai", "Demo Port Services", "Sample contact", PRODUCTS[7], "Navi Mumbai", "1,200 m² gratings", "Contacted", 9.8, "Rubina", addDays(-5), [{ d: addDays(-9), t: "Called; sent catalogue and load tables." }]),
-          seed("Demo — GBARZ rebars, coastal RCC jetty, Ratnagiri", "Demo Marine Infra", "Sample contact", PRODUCTS[9], "Ratnagiri", "180 t", "Won", 36.5, "Arvind Bhavsar", "", [{ d: addDays(-30), t: "Trial order approved by consultant." }, { d: addDays(-6), t: "PO received. Dispatch planned in two lots." }])
-        ];
-
-        var view = { q: "", prod: "", stage: "", sort: "followUp", dir: 1 };
-
-        function fillSelect(sel, list, keep) { if (!keep) sel.innerHTML = ""; list.forEach(function (v) { sel.append(h("option", { value: v, text: v })); }); }
-        $$("[data-products]").forEach(function (s) { fillSelect(s, PRODUCTS); });
-        fillSelect($("#f-prod"), PRODUCTS, true); fillSelect($("#f-stage"), STAGES, true);
-
-        function stCls(s) { return "x-st" + (s === "Won" ? " x-st--won" : s === "Lost" ? " x-st--lost" : ""); }
-        function get(id) { return leads.filter(function (l) { return l.id === id; })[0]; }
-
-        function setStage(id, st) { var l = get(id); if (!l || l.stage === st) return; l.stage = st; l.notes.push({ d: TODAY, t: "Moved to " + st + "." }); render(); toast(l.name.replace(/^Demo — /, "") + " → " + st); }
-
-        function renderKPI() {
-          var open = leads.filter(function (l) { return l.stage !== "Won" && l.stage !== "Lost"; }), won = leads.filter(function (l) { return l.stage === "Won"; });
-          $("#k-total").textContent = leads.length;
-          $("#k-pipe").textContent = L(open.reduce(function (a, l) { return a + (+l.value || 0); }, 0));
-          $("#k-won").textContent = L(won.reduce(function (a, l) { return a + (+l.value || 0); }, 0));
-          $("#k-conv").textContent = (leads.length ? Math.round((won.length / leads.length) * 100) : 0) + "%";
-        }
-
-        function renderBoard() {
-          var b = $("#board"); b.innerHTML = "";
-          STAGES.forEach(function (st, si) {
-            var items = leads.filter(function (l) { return l.stage === st; });
-            var sum = items.reduce(function (a, l) { return a + (+l.value || 0); }, 0);
-            var body = h("div", { class: "x-col__b" });
-            var col = h("div", { class: "x-col", "data-stage": st, role: "group", "aria-label": st + " stage" }, h("div", { class: "x-col__h" }, h("span", { text: st + " · " + items.length }), h("span", { text: L(sum) })), body);
-            col.addEventListener("dragover", function (e) { e.preventDefault(); col.classList.add("is-over"); });
-            col.addEventListener("dragleave", function () { col.classList.remove("is-over"); });
-            col.addEventListener("drop", function (e) { e.preventDefault(); col.classList.remove("is-over"); setStage(e.dataTransfer.getData("text/plain"), st); });
-            if (!items.length) body.append(h("p", { class: "x-empty", text: "Drop a lead here" }));
-            items.forEach(function (l) {
-              var c = h("div", { class: "x-kc", draggable: "true" },
-                h("button", { class: "x-kc__t", type: "button", text: l.name, onclick: function () { openDrawer(l.id); } }),
-                h("div", { class: "x-kc__m" }, h("span", { text: l.assignee }), h("b", { text: L(l.value) })),
-                h("div", { class: "x-kc__m" }, h("span", { text: l.followUp ? "Follow-up " + fmtDate(l.followUp) : "No follow-up" })),
-                h("div", { class: "x-kc__mv" },
-                  h("button", { class: "x-mv", type: "button", "aria-label": "Move back to " + (STAGES[si - 1] || ""), disabled: si === 0, text: "‹ Back", onclick: function () { setStage(l.id, STAGES[si - 1]); } }),
-                  h("button", { class: "x-mv", type: "button", "aria-label": "Move forward to " + (STAGES[si + 1] || ""), disabled: si === STAGES.length - 1, text: "Next ›", onclick: function () { setStage(l.id, STAGES[si + 1]); } })));
-              c.addEventListener("dragstart", function (e) { e.dataTransfer.setData("text/plain", l.id); e.dataTransfer.effectAllowed = "move"; c.classList.add("is-drag"); });
-              c.addEventListener("dragend", function () { c.classList.remove("is-drag"); });
-              body.append(c);
-            });
-            b.append(col);
-          });
-        }
-
-        function renderTable() {
-          var q = view.q.toLowerCase();
-          var rows = leads.filter(function (l) {
-            return (!view.prod || l.product === view.prod) && (!view.stage || l.stage === view.stage) &&
-              (!q || [l.name, l.company, l.location, l.contact, l.assignee].join(" ").toLowerCase().indexOf(q) > -1);
-          });
-          rows.sort(function (a, b) {
-            var k = view.sort, x = a[k], y = b[k];
-            if (k === "value") { x = +x || 0; y = +y || 0; }
-            else if (k === "stage") { x = STAGES.indexOf(x); y = STAGES.indexOf(y); }
-            else if (k === "followUp") { x = x || "9999"; y = y || "9999"; }
-            else { x = String(x).toLowerCase(); y = String(y).toLowerCase(); }
-            return (x > y ? 1 : x < y ? -1 : 0) * view.dir;
-          });
-          var tb = $("#tbody"); tb.innerHTML = "";
-          if (!rows.length) tb.append(h("tr", null, h("td", { colspan: "6", class: "x-muted", text: "No leads match these filters." })));
-          rows.forEach(function (l) {
-            var over = l.followUp && l.followUp < TODAY && l.stage !== "Won" && l.stage !== "Lost";
-            var tr = h("tr", { tabindex: "0", "aria-label": "Open " + l.name },
-              h("td", null, l.name, h("small", { text: l.company + " · " + l.location })),
-              h("td", { text: l.product }),
-              h("td", null, h("span", { class: stCls(l.stage), text: l.stage })),
-              h("td", { class: "num", text: L(l.value) }),
-              h("td", { text: l.assignee }),
-              h("td", { class: "num", style: over ? "color:#ff8a73" : null, text: fmtDate(l.followUp) + (over ? " · overdue" : "") }));
-            tr.addEventListener("click", function () { openDrawer(l.id); });
-            tr.addEventListener("keydown", function (e) { if (e.key === "Enter") openDrawer(l.id); });
-            tb.append(tr);
-          });
-          $("#t-count").textContent = rows.length + " of " + leads.length;
-          $$(".x-tbl th").forEach(function (th) { if (th.dataset.k === view.sort) th.setAttribute("aria-sort", view.dir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort"); th.querySelector("button").textContent = th.querySelector("button").textContent.replace(/ [↑↓]$/, "") + (th.dataset.k === view.sort ? (view.dir > 0 ? " ↑" : " ↓") : ""); });
-        }
-
-        function renderDue() {
-          var lim = addDays(7), ul = $("#due"); ul.innerHTML = "";
-          var due = leads.filter(function (l) { return l.followUp && l.followUp <= lim && l.stage !== "Won" && l.stage !== "Lost"; }).sort(function (a, b) { return a.followUp < b.followUp ? -1 : 1; });
-          if (!due.length) ul.append(h("li", { class: "x-empty", text: "Nothing due this week." }));
-          due.forEach(function (l) {
-            var over = l.followUp < TODAY, today = l.followUp === TODAY;
-            ul.append(h("li", { class: over ? "is-over" : null }, h("button", { type: "button", onclick: function () { openDrawer(l.id); } },
-              h("span", { text: l.name.replace(/^Demo — /, "Demo · ") }), h("span", { class: "x-when", text: over ? "Overdue · " + fmtDate(l.followUp) : today ? "Today" : fmtDate(l.followUp) }),
-              h("small", { text: l.assignee + " · " + l.stage }))));
-          });
-        }
-
-        function renderCalcLeads() {
-          var s = $("#cq-lead"), cur = s.value; s.innerHTML = "";
-          leads.forEach(function (l) { s.append(h("option", { value: l.id, text: l.name })); });
-          if (cur && get(cur)) s.value = cur;
-        }
-        function calc() {
-          var w = +$("#cq-w").value || 0, sub = w * ((+$("#cq-r").value || 0) + (+$("#cq-g").value || 0)), gst = sub * 0.18;
-          $("#cq-sub").textContent = inr(sub); $("#cq-gst").textContent = inr(gst); $("#cq-tot").textContent = inr(sub + gst) + " · " + L((sub + gst) / 1e5);
-          return (sub + gst) / 1e5;
-        }
-        ["#cq-w", "#cq-r", "#cq-g"].forEach(function (s) { $(s).addEventListener("input", calc); });
-        $("#cq-write").addEventListener("click", function () {
-          var l = get($("#cq-lead").value); if (!l) return; var v = Math.round(calc() * 10) / 10;
-          l.value = v; l.notes.push({ d: TODAY, t: "Quick quote: " + $("#cq-w").value + " kg × (₹" + $("#cq-r").value + " + ₹" + $("#cq-g").value + ")/kg + GST = " + L(v) + "." });
-          render(); toast("Value " + L(v) + " written to lead");
-        });
-
-        function render() { renderKPI(); renderBoard(); renderTable(); renderDue(); renderCalcLeads(); if (openId) openDrawer(openId, true); }
-
-        /* drawer */
-        var openId = null, lastFocus = null;
-        function field(label, input) { var id = "d-" + Math.random().toString(36).slice(2, 8); input.id = id; return h("div", { class: "x-field" }, h("label", { for: id, text: label }), input); }
-        function sel(list, val, onch) { var s = h("select", { class: "x-in x-in--box" }); list.forEach(function (v) { s.append(h("option", { value: v, text: v })); }); s.value = val; s.addEventListener("change", function () { onch(s.value); }); return s; }
-        function openDrawer(id, keep) {
-          var l = get(id), d = $("#drawer"); if (!l) return;
-          if (!keep) lastFocus = document.activeElement;
-          openId = id; d.innerHTML = "";
-          var nameIn = h("input", { class: "x-in x-in--box", value: l.name }); nameIn.addEventListener("change", function () { l.name = nameIn.value.trim() || l.name; render(); });
-          var valIn = h("input", { class: "x-in x-in--box", type: "number", min: "0", step: "0.1", value: l.value }); valIn.addEventListener("change", function () { l.value = +valIn.value || 0; render(); });
-          var fuIn = h("input", { class: "x-in x-in--box", type: "date", value: l.followUp }); fuIn.addEventListener("change", function () { l.followUp = fuIn.value; render(); });
-          var note = h("textarea", { class: "x-in x-in--box", "aria-label": "New note", placeholder: "Add a call note, site visit or next step" });
-          var list = h("ol", { class: "x-notes" });
-          l.notes.slice().reverse().forEach(function (n) { list.append(h("li", null, h("small", { text: fmtDate(n.d) }), n.t)); });
-          if (!l.notes.length) list.append(h("li", { text: "No notes yet." }));
-          d.append(
-            h("div", { class: "x-drawer__h" }, h("h3", { id: "d-title", text: l.name }), h("button", { class: "x-x", type: "button", "aria-label": "Close", text: "×", onclick: closeDrawer })),
-            h("div", { class: "x-dinfo" }, h("span", { text: l.company + " · " + l.contact }), h("span", { text: [l.phone, l.email].filter(Boolean).join(" · ") }), h("span", { text: l.product + " · " + (l.qty || "—") + " · " + (l.location || "—") })),
-            field("Lead name", nameIn),
-            h("div", { class: "x-dgrid" },
-              field("Stage", sel(STAGES, l.stage, function (v) { setStage(l.id, v); })),
-              field("Value, ₹ lakh", valIn),
-              field("Follow-up date", fuIn),
-              field("Assigned to", sel(OWNERS, l.assignee, function (v) { l.assignee = v; l.notes.push({ d: TODAY, t: "Assigned to " + v + "." }); render(); }))),
-            h("p", { class: "x-lab", text: "Notes" }), list, note,
-            h("button", { class: "x-btn x-btn--sm", type: "button", style: "justify-self:start", text: "Add note", onclick: function () { var t = note.value.trim(); if (!t) return; l.notes.push({ d: TODAY, t: t }); render(); } }));
-          d.classList.add("is-on"); d.setAttribute("aria-hidden", "false"); $("#scrim").classList.add("is-on");
-          if (!keep) setTimeout(function () { d.querySelector(".x-x").focus(); }, 50);
-        }
-        function closeDrawer() { openId = null; var d = $("#drawer"); d.classList.remove("is-on"); d.setAttribute("aria-hidden", "true"); $("#scrim").classList.remove("is-on"); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
-        $("#scrim").addEventListener("click", closeDrawer);
-        addEventListener("keydown", function (e) { if (e.key === "Escape" && openId) closeDrawer(); });
-
-        /* filters + sort */
-        $("#f-q").addEventListener("input", function (e) { view.q = e.target.value; renderTable(); });
-        $("#f-prod").addEventListener("change", function (e) { view.prod = e.target.value; renderTable(); });
-        $("#f-stage").addEventListener("change", function (e) { view.stage = e.target.value; renderTable(); });
-        $$(".x-tbl th").forEach(function (th) { th.querySelector("button").addEventListener("click", function () { var k = th.dataset.k; view.dir = view.sort === k ? -view.dir : 1; view.sort = k; renderTable(); }); });
-
-        $("#c-new").addEventListener("click", function () {
-          var l = { id: nid(), name: "New lead", company: "—", contact: "—", phone: "", email: "", product: PRODUCTS[0], location: "", qty: "", stage: "New", value: 0, assignee: OWNERS[0], followUp: addDays(1), created: TODAY, notes: [{ d: TODAY, t: "Lead created in Pentax Command." }] };
-          leads.unshift(l); render(); openDrawer(l.id);
-        });
-
-        /* CSV */
-        var COLS = ["id", "name", "company", "contact", "phone", "email", "product", "location", "qty", "stage", "value", "assignee", "followUp", "created", "notes"];
-        function esc(v) { v = String(v == null ? "" : v); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
-        $("#c-exp").addEventListener("click", function () {
-          var lines = [COLS.join(",")].concat(leads.map(function (l) { return COLS.map(function (c) { return esc(c === "notes" ? l.notes.map(function (n) { return n.d + " — " + n.t; }).join(" || ") : l[c]); }).join(","); }));
-          var blob = new Blob(["\ufeff" + lines.join("\r\n")], { type: "text/csv;charset=utf-8" });
-          var a = h("a", { href: URL.createObjectURL(blob), download: "pentax-command-leads-" + TODAY + ".csv" });
-          document.body.append(a); a.click(); a.remove(); toast("Exported " + leads.length + " leads to CSV");
-        });
-        function parseCSV(s) {
-          var rows = [], row = [], f = "", q = false;
-          for (var i = 0; i < s.length; i++) { var c = s[i];
-            if (q) { if (c === '"') { if (s[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
-            else if (c === '"') q = true; else if (c === ",") { row.push(f); f = ""; }
-            else if (c === "\n" || c === "\r") { if (c === "\r" && s[i + 1] === "\n") i++; row.push(f); rows.push(row); row = []; f = ""; }
-            else f += c; }
-          if (f || row.length) { row.push(f); rows.push(row); }
-          return rows.filter(function (r) { return r.some(function (x) { return x !== ""; }); });
-        }
-        $("#c-imp").addEventListener("click", function () { toast("Choose a CSV file exported from Pentax Command"); $("#c-file").click(); });
-        $("#c-file").addEventListener("change", function (e) {
-          var file = e.target.files[0]; if (!file) return; var rd = new FileReader();
-          rd.onload = function () {
-            var rows = parseCSV(String(rd.result).replace(/^\ufeff/, "")); if (rows.length < 2) { toast("That CSV has no leads"); return; }
-            var head = rows[0].map(function (x) { return x.trim(); }), n = 0;
-            rows.slice(1).forEach(function (r) {
-              var o = {}; head.forEach(function (k, i) { o[k] = r[i] == null ? "" : r[i]; });
-              var l = { id: o.id || nid(), name: o.name || "Imported lead", company: o.company || "—", contact: o.contact || "—", phone: o.phone || "", email: o.email || "", product: o.product || PRODUCTS[0], location: o.location || "", qty: o.qty || "", stage: STAGES.indexOf(o.stage) > -1 ? o.stage : "New", value: +o.value || 0, assignee: o.assignee || OWNERS[0], followUp: /^\d{4}-\d{2}-\d{2}$/.test(o.followUp) ? o.followUp : "", created: o.created || TODAY,
-                notes: (o.notes || "").split(" || ").filter(Boolean).map(function (s) { var p = s.split(" — "); return p.length > 1 ? { d: p.shift(), t: p.join(" — ") } : { d: TODAY, t: s }; }) };
-              var ex = leads.findIndex(function (x) { return x.id === l.id; }); if (ex > -1) leads[ex] = l; else leads.push(l); n++;
-            });
-            e.target.value = ""; render(); toast("Imported " + n + " leads");
-          };
-          rd.readAsText(file);
-        });
-
-        /* quote form → lead */
-        $("#q-send").addEventListener("click", function () {
-          var v = function (id) { return $("#" + id).value.trim(); }, err = $("#q-err");
-          if (!v("q-name")) { err.textContent = "Please add your name."; $("#q-name").focus(); return; }
-          if (!v("q-phone") && !v("q-email")) { err.textContent = "Please add a phone number or email."; $("#q-phone").focus(); return; }
-          err.textContent = "";
-          var company = v("q-company"), product = $("#q-product").value, qty = v("q-qty"), loc = v("q-loc");
-          var l = { id: nid(), name: (qty ? qty + " " : "") + product.replace(/^Solar — /, "Solar ") + (company ? ", " + company : loc ? ", " + loc : ""), company: company || "—", contact: v("q-name"), phone: v("q-phone"), email: v("q-email"), product: product, location: loc, qty: qty, stage: "New", value: 0, assignee: OWNERS[0], followUp: addDays(1), created: TODAY, notes: [{ d: TODAY, t: "Quote request from website." + (v("q-msg") ? " Message: " + v("q-msg") : "") }] };
-          leads.unshift(l); render();
-          ["q-name", "q-company", "q-phone", "q-email", "q-loc", "q-qty", "q-msg"].forEach(function (id) { $("#" + id).value = ""; });
-          var wa = "New enquiry from website%0AName: " + encodeURIComponent(l.contact) + "%0ACompany: " + encodeURIComponent(company) + "%0APhone: " + encodeURIComponent(l.phone) + "%0AEmail: " + encodeURIComponent(l.email) + "%0AProduct: " + encodeURIComponent(product) + "%0ALocation: " + encodeURIComponent(loc) + "%0ACapacity: " + encodeURIComponent(qty);
-          if (!document.body.classList.contains("is-crm")) window.open("https://wa.me/918424022515?text=" + wa, "_blank", "noopener");
-          toast("Thank you — request received. Our team will reply shortly.");
-        });
-
-        /* estimator */
-        var eKw = $("#e-kw"), eKws = $("#e-kws"), eType = $("#e-type"), wind = 1, shown = { c: 0, s: 0, g: 0 }, eRaf;
-        function words(v) { return v >= 1e7 ? "≈ ₹" + (v / 1e7).toFixed(2) + " crore" : v >= 1e5 ? "≈ ₹" + (v / 1e5).toFixed(2) + " lakh" : ""; }
-        function kg(v) { return v >= 1000 ? (v / 1000).toLocaleString("en-IN", { maximumFractionDigits: 1 }) + " t" : Math.round(v).toLocaleString("en-IN") + " kg"; }
-        function est() {
-          var kw = Math.min(5000, Math.max(1, +eKw.value || 1)), rate = +eType.value * wind, t = eType.options[eType.selectedIndex].text;
-          var to = { c: kw * 1000 * rate, s: kw * 45 * (/Elevated|Carport/.test(t) ? 1.3 : 1) };
-          to.g = to.c * 0.18;
-          $("#e-rate").textContent = "₹" + rate.toFixed(2) + "/W" + (wind > 1 ? " (₹" + (+eType.value).toFixed(1) + " × " + wind.toFixed(2) + ")" : "");
-          $("#e-word").textContent = words(to.c); $("#e-tot").textContent = inr(to.c + to.g) + " " + words(to.c + to.g).replace("≈ ", "· ");
-          var from = { c: shown.c, s: shown.s, g: shown.g }, t0 = performance.now(), d = RM ? 0 : 600;
-          cancelAnimationFrame(eRaf);
-          (function step(n) { var p = d ? Math.min(1, (n - t0) / d) : 1, e = 1 - Math.pow(1 - p, 3);
-            ["c", "s", "g"].forEach(function (k) { shown[k] = from[k] + (to[k] - from[k]) * e; });
-            $("#e-cost").textContent = inr(shown.c); $("#e-steel").textContent = kg(shown.s); $("#e-gst").textContent = inr(shown.g);
-            if (p < 1) eRaf = requestAnimationFrame(step); })(t0);
-        }
-        eKw.addEventListener("input", function () { if (eKw.value) eKws.value = Math.min(5000, Math.max(1, +eKw.value)); est(); });
-        eKw.addEventListener("change", function () { eKw.value = Math.min(5000, Math.max(1, Math.round(+eKw.value || 1))); est(); });
-        eKws.addEventListener("input", function () { eKw.value = eKws.value; est(); });
-        eType.addEventListener("change", est);
-        $$("#e-wind button").forEach(function (b) { b.addEventListener("click", function () { wind = +b.dataset.m; $$("#e-wind button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); est(); }); });
-        $("#e-quote").addEventListener("click", function () {
-          var t = eType.options[eType.selectedIndex].text, kw = Math.min(5000, Math.max(1, Math.round(+eKw.value || 1)));
-          $("#q-product").value = { "Ground mounted": PRODUCTS[0], "Carport": PRODUCTS[4] }[t] || PRODUCTS[1];
-          $("#q-qty").value = kw.toLocaleString("en-IN") + " kW";
-          if (!$("#q-msg").value.trim()) $("#q-msg").value = "From the estimator: " + t + ", " + $("#e-wind [aria-pressed=true]").textContent + " wind zone, indicative " + $("#e-cost").textContent + " + GST.";
-          $("#quote").scrollIntoView({ behavior: RM ? "auto" : "smooth" }); setTimeout(function () { $("#q-name").focus({ preventScroll: true }); }, RM ? 0 : 700);
-        });
-        est();
-
-        /* projects: filter + lightbox */
-        var items = $$(".x-pj__it"), lb = $("#lb"), lbI = -1, lbFrom;
-        $$(".x-filt button").forEach(function (b) { b.addEventListener("click", function () {
-          var f = b.dataset.f; $$(".x-filt button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
-          items.forEach(function (it) { it.hidden = f !== "all" && it.dataset.s !== f; });
-        }); });
-        function vis() { return items.filter(function (it) { return !it.hidden; }); }
-        function lbShow(i) { var v = vis(); lbI = (i + v.length) % v.length; var it = v[lbI], box = $("#lb-img"); box.innerHTML = "";
-          var im = it.querySelector("img").cloneNode(true); im.removeAttribute("loading"); box.append(im);
-          $("#lb-cap").textContent = it.querySelector("span").lastChild.textContent + " · " + (lbI + 1) + " / " + v.length; }
-        function lbClose() { lb.classList.remove("is-on"); lb.setAttribute("aria-hidden", "true"); lbI = -1; if (lbFrom) lbFrom.focus(); }
-        items.forEach(function (it) { it.addEventListener("click", function () { lbFrom = it; lbShow(vis().indexOf(it)); lb.classList.add("is-on"); lb.setAttribute("aria-hidden", "false"); $(".x-lb__close").focus(); }); });
-        $$("[data-lb]").forEach(function (b) { b.addEventListener("click", function () { var d = +b.dataset.lb; if (d) lbShow(lbI + d); else lbClose(); }); });
-        lb.addEventListener("click", function (e) { if (e.target === lb || e.target.id === "lb-img") lbClose(); });
-        addEventListener("keydown", function (e) { if (lbI < 0) return; if (e.key === "Escape") lbClose(); else if (e.key === "ArrowLeft") lbShow(lbI - 1); else if (e.key === "ArrowRight") lbShow(lbI + 1); });
-
-        render(); calc();
-      })();
-    </script>
-  </body>
+addEventListener("storage",render);
+render();
+})();
+</script>
+</body>
 </html>
